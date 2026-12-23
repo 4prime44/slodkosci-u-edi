@@ -1,0 +1,152 @@
+@font-face{font-family:"Bellota";font-weight:400;font-display:swap;src:url(../czcionki/bellota-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Bellota";font-weight:400;font-display:swap;src:url(../czcionki/bellota-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Bellota";font-weight:700;font-display:swap;src:url(../czcionki/bellota-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Bellota";font-weight:700;font-display:swap;src:url(../czcionki/bellota-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Bellota Text";font-weight:400;font-display:swap;src:url(../czcionki/bellota-text-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Bellota Text";font-weight:400;font-display:swap;src:url(../czcionki/bellota-text-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Bellota Text";font-weight:700;font-display:swap;src:url(../czcionki/bellota-text-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Bellota Text";font-weight:700;font-display:swap;src:url(../czcionki/bellota-text-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+
+:root{
+  --czekolada:#3b2116; --kakao:#6f4630; --biszkopt:#e3c08f; --krem:#fff1d6; --biel:#fff; --malina:#b3263a;
+  --tytul:"Bellota",Georgia,serif; --tekst:"Bellota Text","Trebuchet MS",sans-serif;
+  --bok:clamp(1.1rem,4vw,3.5rem);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--biel);color:var(--czekolada);font:400 1.125rem/1.6 var(--tekst)}
+h1,h2,h3,h4{font-family:var(--tytul);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}
+ul{list-style:none;margin:0;padding:0}
+img{display:block;max-width:100%}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--malina);outline-offset:3px}
+.czekolada :focus-visible{outline-color:var(--krem)}
+.ukryj{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pomin{position:absolute;left:1rem;top:-5rem;background:var(--krem);padding:.6rem 1rem;z-index:9}
+.pomin:focus{top:1rem}
+
+.guzik{display:inline-block;border:0;border-radius:999px;padding:.8rem 1.6rem;background:var(--czekolada);color:var(--biel);font-weight:700;text-decoration:none;text-align:center}
+.guzik:hover{background:var(--kakao)}
+.guzik:disabled{opacity:.6;cursor:default}
+.czekolada .guzik{background:var(--krem);color:var(--czekolada)}
+.czekolada .guzik:hover{background:var(--biszkopt)}
+
+/* Polewa czekoladowa ścieka z nagłówka na stronę */
+.czekolada{position:relative;background:var(--czekolada);color:var(--krem)}
+.czekolada::after{content:"";position:absolute;inset:calc(100% - 1px) 0 auto;height:140px;background:url(polewa.svg) center top/900px 140px repeat-x;pointer-events:none;z-index:1}
+.czolo{max-width:82rem;margin:auto;padding:clamp(1.5rem,4vw,3.5rem) var(--bok) 0;display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(1.5rem,5vw,5rem);align-items:center}
+.czolo-tekst{display:grid;gap:1.4rem;justify-items:start;padding-bottom:2rem}
+.czolo h1{font-size:clamp(2.7rem,6.6vw,5.6rem);line-height:1.02}
+.czolo p{font-size:1.3rem;max-width:26ch}
+.czolo img{position:relative;z-index:2;width:100%;height:min(66vh,35rem);object-fit:cover;object-position:50% 62%;border-radius:18rem 18rem 0 0;margin-bottom:-4.5rem}
+
+.zakladki{position:sticky;top:0;z-index:5;margin-top:9.5rem;padding:.4rem var(--bok);background:var(--biel);display:flex;justify-content:center;gap:clamp(1.2rem,6vw,4rem)}
+.zakladki a{font:700 clamp(1.5rem,4.5vw,2.3rem)/1.2 var(--tytul);text-decoration:none;padding:.5rem .2rem;border-bottom:5px solid transparent;color:var(--kakao)}
+.zakladki a:hover{border-color:var(--biszkopt)}
+.zakladki a[aria-current]{color:var(--czekolada);border-color:var(--czekolada)}
+
+#galeria{max-width:82rem;margin:auto;padding:1.2rem var(--bok) 5rem;min-height:60vh}
+#galeria:focus{outline:0}
+.filtry,.plakietki{display:flex;flex-wrap:wrap;gap:.5rem}
+.filtry{justify-content:center;margin-bottom:2rem}
+.filtry button,.plakietki button{border:2px solid var(--biszkopt);background:var(--biel);border-radius:999px;padding:.45rem 1.1rem;min-height:2.75rem}
+.filtry button:hover,.plakietki button:hover{background:var(--krem)}
+.filtry button[aria-pressed=true],.plakietki button[aria-pressed=true]{background:var(--biszkopt);font-weight:700}
+.komunikat{background:var(--krem);padding:.9rem 1.2rem;border-radius:.6rem;margin:0 auto 1.5rem;max-width:40rem;text-align:center}
+.pusto{text-align:center;padding:3rem 0;font-size:1.25rem}
+
+.torty{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(17rem,44%),1fr));gap:2rem clamp(.8rem,2vw,1.6rem)}
+.tort{display:block;width:100%;border:0;background:none;padding:0;text-align:left}
+.tort span{display:block;font:700 1.25rem/1.25 var(--tytul);padding-top:.7rem}
+.tort:hover span{text-decoration:underline;text-underline-offset:.2em}
+.torty img,.ciasto img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--krem);border-radius:.4rem}
+img.brak{opacity:.4}
+
+.ciasta{display:grid;gap:clamp(2rem,5vw,3.5rem);max-width:60rem;margin:auto}
+.ciasto{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--krem);border-radius:.4rem;overflow:hidden}
+.ciasto button{border:0;padding:0;background:none}
+.ciasto img{height:100%;aspect-ratio:1;border-radius:0}
+.ciasto>div{padding:clamp(1.2rem,4vw,2.5rem);display:grid;gap:1rem;align-content:center}
+.ciasto h3{font-size:clamp(1.6rem,4vw,2.3rem)}
+.opis{white-space:pre-line;overflow-wrap:anywhere;max-width:60ch}
+.skladniki h4{font-size:1.2rem;margin-bottom:.3rem}
+.skladniki ul{columns:2;column-gap:1.5rem}
+.skladniki li{padding-left:1.1rem;text-indent:-1.1rem;overflow-wrap:anywhere;break-inside:avoid}
+.skladniki li::before{content:"–";display:inline-block;width:1.1rem;text-indent:0;color:var(--kakao)}
+
+dialog{border:0;padding:0;color:inherit;background:var(--biel);border-radius:.8rem}
+dialog::backdrop{background:rgb(59 33 22/.75)}
+#okno{width:min(64rem,94vw);max-width:none;max-height:92dvh;overflow:auto}
+#okno[open]{display:grid;grid-template-columns:1.1fr 1fr}
+.okno-zdjecie{position:relative;background:var(--krem);min-height:20rem}
+#okno-img{width:100%;height:100%;max-height:92dvh;object-fit:cover}
+.okno-tekst{padding:clamp(1.3rem,4vw,2.8rem);display:grid;gap:1.2rem;align-content:center;justify-items:start}
+.okno-tekst h2{font-size:clamp(1.7rem,4vw,2.5rem);padding-right:2rem}
+.zamknij{position:absolute;right:.7rem;top:.7rem;z-index:2;width:2.75rem;height:2.75rem;border-radius:50%;border:0;background:var(--krem)}
+.przelacz{position:absolute;bottom:1rem;inset-inline:0;display:flex;justify-content:center;gap:.4rem}
+.przelacz button{border:0;border-radius:999px;padding:.55rem 1.1rem;background:var(--biel)}
+.przelacz button[aria-pressed=true]{background:var(--czekolada);color:var(--biel)}
+
+footer{background:var(--krem);padding:2.2rem var(--bok);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 2rem}
+footer p:last-child{display:flex;gap:1.5rem}
+
+/* Panel */
+.pasek{display:flex;align-items:center;gap:1.2rem;padding:1rem var(--bok)}
+.pasek h1{font-size:1.6rem;margin-right:auto}
+.pasek::after{height:70px;background-size:450px 70px}
+.pasek button{border:0;background:none;text-decoration:underline;text-underline-offset:.2em;padding:.5rem 0}
+.panel main{max-width:40rem;margin:auto;padding:6rem 1.1rem 4rem}
+.panel form,#reszta{display:grid;gap:1.6rem}
+.panel h2{font-size:1.9rem}
+.panel h3{font-size:1.35rem;margin:1.6rem 0 .6rem}
+.panel section{margin-top:4rem}
+.panel label:not(.foto){display:grid;gap:.4rem;font-weight:700}
+.panel input:not([type=file]),textarea{width:100%;font-weight:400;border:2px solid var(--biszkopt);border-radius:.6rem;padding:.75rem .9rem;background:var(--biel)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-weight:700;padding:0;margin-bottom:.6rem}
+.rodzaje{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.rodzaje button{min-height:5.5rem;border:3px solid var(--biszkopt);background:var(--krem);border-radius:.8rem;font:700 1.25rem/1.2 var(--tytul);padding:.5rem}
+.rodzaje button[aria-pressed=true]{background:var(--czekolada);border-color:var(--czekolada);color:var(--biel)}
+.zdjecia-pola{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.foto{position:relative;display:grid;place-items:center;min-height:13rem;border:3px dashed var(--biszkopt);border-radius:.8rem;background:var(--krem);text-align:center;cursor:pointer;overflow:hidden}
+.foto:focus-within{outline:3px solid var(--malina);outline-offset:3px}
+.foto input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.foto span{padding:1rem;font-weight:700;pointer-events:none}
+.foto img:not([hidden])+span{position:absolute;bottom:.6rem;padding:.3rem .9rem;background:var(--biel);border-radius:999px}
+.wpisz{display:flex;gap:.5rem;margin-top:.8rem}
+.wpisz button,.wpisy button{border:2px solid var(--czekolada);background:var(--biel);border-radius:.6rem;padding:.5rem 1.1rem;font-weight:700}
+.wybrane{margin-top:.6rem}
+.wybrane li{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--krem);overflow-wrap:anywhere}
+.wybrane li::before{content:"–";margin-right:.6rem}
+.wybrane button{margin-left:auto;border:0;background:none;width:2.75rem;height:2.75rem}
+#zapisz{font-size:1.3rem;padding:1.1rem}
+.lekki{border:0;background:none;text-decoration:underline;text-underline-offset:.2em;padding:.7rem}
+.blad{color:var(--malina);font-weight:700}
+.blad:empty{display:none}
+.udalo{background:var(--krem);border-left:6px solid var(--czekolada);padding:1rem;margin-bottom:1.6rem;font-weight:700}
+.wpisy li{display:grid;grid-template-columns:4.5rem 1fr auto;gap:1rem;align-items:center;padding:.6rem 0;border-bottom:1px solid var(--biszkopt);overflow-wrap:anywhere}
+.wpisy img{width:4.5rem;height:4.5rem;object-fit:cover;border-radius:.4rem;background:var(--krem)}
+.pytanie{padding:1.6rem;width:min(26rem,92vw)}
+.pytanie p:first-child{font:700 1.4rem/1.25 var(--tytul);margin-bottom:.4rem}
+.pytanie div{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.4rem}
+.guzik.usun{background:var(--malina)}
+
+@media (max-width:44rem){
+  .czolo{grid-template-columns:1fr;gap:0}
+  .czolo img{height:19rem;width:min(100%,21rem);margin-inline:auto}
+  .czolo-tekst{gap:1rem;padding-bottom:1.6rem}
+  .ciasto,#okno[open]{grid-template-columns:1fr}
+  .ciasto img{height:auto}
+  .torty{gap:1.4rem .8rem}
+  .tort span{font-size:1.08rem}
+  #okno-img{max-height:62dvh}
+}
+@media (prefers-reduced-motion:no-preference){
+  dialog[open]{animation:wejscie .22s ease-out}
+  @keyframes wejscie{from{opacity:0;transform:scale(.97)}}
+}

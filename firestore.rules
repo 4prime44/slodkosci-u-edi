@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function edyta() {
+      // Wklej identyfikator użytkownika (UID) z Firebase: Authentication → Users
+      return request.auth != null && request.auth.uid == 'WKLEJ_TUTAJ_UID';
+    }
+    match /wpisy/{id} {
+      allow read: if true;
+      allow delete: if edyta();
+      allow create: if edyta()
+        && request.resource.data.keys().hasOnly(['kategoria','nazwa','opis','skladniki','dlaKogo','maDrugie','utworzono'])
+        && request.resource.data.kategoria in ['torty','ciasta','ciastka']
+        && request.resource.data.nazwa is string
+        && request.resource.data.nazwa.size() > 0 && request.resource.data.nazwa.size() <= 80
+        && request.resource.data.opis is string && request.resource.data.opis.size() <= 1500
+        && request.resource.data.skladniki is list && request.resource.data.skladniki.size() <= 30
+        && request.resource.data.dlaKogo is list
+        && request.resource.data.dlaKogo.hasOnly(['dzieci','niej','niego'])
+        && request.resource.data.maDrugie is bool
+        && request.resource.data.utworzono == request.time;
+    }
+    match /zdjecia/{id} {
+      allow get: if true;
+      allow delete: if edyta();
+      allow create: if edyta() && request.resource.data.keys().hasOnly(['dane']) && request.resource.data.dane is bytes;
+    }
+    match /ukryte/{id} {
+      allow read: if true;
+      allow write: if edyta();
+    }
+  }
+}

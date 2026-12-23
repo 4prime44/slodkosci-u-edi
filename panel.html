@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panel: Wyszukane Słodkości u Edi</title>
+<meta name="theme-color" content="#3b2116">
+<link rel="icon" href="css/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/panel.js"></script>
+</head>
+<body class="panel">
+<header class="czekolada pasek">
+  <h1>Panel Edyty</h1>
+  <a id="do-strony" href="index.html">Zobacz stronę</a>
+  <button id="wyloguj" type="button" hidden>Wyloguj</button>
+</header>
+<main>
+  <p id="start" role="status">Wczytuję…</p>
+
+  <form id="logowanie" hidden>
+    <h2>Zaloguj się</h2>
+    <label>E-mail <input name="email" type="email" autocomplete="username" required></label>
+    <label>Hasło <input name="haslo" type="password" autocomplete="current-password" required></label>
+    <p class="blad" role="alert"></p>
+    <button class="guzik">Zaloguj</button>
+    <button id="zapomniane" class="lekki" type="button">Nie pamiętam hasła</button>
+  </form>
+
+  <div id="zalogowana" hidden>
+    <p id="udalo" class="udalo" role="status" hidden></p>
+    <form id="dodawanie" novalidate>
+      <fieldset>
+        <legend>Co dodajesz?</legend>
+        <div id="rodzaje" class="rodzaje"></div>
+      </fieldset>
+      <div id="reszta" hidden>
+        <div class="zdjecia-pola">
+          <label class="foto"><input id="plik1" type="file" accept="image/*"><img alt="" hidden><span id="opis1"></span></label>
+          <label class="foto"><input id="plik2" type="file" accept="image/*"><img alt="" hidden><span id="opis2"></span></label>
+        </div>
+        <label>Nazwa <input id="nazwa" maxlength="80" autocomplete="off"></label>
+        <label>Opis (można pominąć) <textarea id="opis" rows="4" maxlength="1500"></textarea></label>
+        <fieldset>
+          <legend>Składniki (można pominąć)</legend>
+          <div id="podpowiedzi" class="plakietki"></div>
+          <div class="wpisz"><input id="skladnik" aria-label="Inny składnik" placeholder="Wpisz inny składnik" autocomplete="off" enterkeyhint="done"><button id="dodaj-skladnik" type="button">Dodaj</button></div>
+          <ul id="skladniki" class="wybrane"></ul>
+        </fieldset>
+        <fieldset id="dla-kogo-pole">
+          <legend>Dla kogo? (można pominąć)</legend>
+          <div id="dla-kogo" class="plakietki"></div>
+        </fieldset>
+        <p class="blad" role="alert"></p>
+        <button class="guzik" id="zapisz">Dodaj na stronę</button>
+      </div>
+    </form>
+    <section>
+      <h2>Co jest na stronie</h2>
+      <p id="lista-blad" class="blad" role="alert"></p>
+      <div id="wpisy"></div>
+    </section>
+  </div>
+</main>
+<dialog id="pytanie" class="pytanie" aria-labelledby="pytanie-tekst">
+  <p id="pytanie-tekst"></p>
+  <p>Nie da się tego cofnąć.</p>
+  <div><button id="nie" class="lekki" type="button">Zostaw</button><button id="tak" class="guzik usun" type="button">Usuń</button></div>
+</dialog>
+</body>
+</html>

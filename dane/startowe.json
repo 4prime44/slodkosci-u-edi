@@ -1,0 +1,196 @@
+[
+ {
+  "id": "tort-figi",
+  "kategoria": "torty",
+  "nazwa": "Tort z figami",
+  "opis": "Jasny krem, malinowa polewa i wianek z fig, winogron i owoców leśnych.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-figi.webp"
+ },
+ {
+  "id": "tort-piwonie",
+  "kategoria": "torty",
+  "nazwa": "Tort z piwoniami",
+  "opis": "Dwa wianki z różowych kwiatów, na górze i u podstawy.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-piwonie.webp"
+ },
+ {
+  "id": "tort-narzedzia",
+  "kategoria": "torty",
+  "nazwa": "Tort dla majsterkowicza",
+  "opis": "Czekoladowa polewa, słodycze i owoce dookoła, a na środku młotek i piła.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-narzedzia.webp"
+ },
+ {
+  "id": "tort-mis-gwiazdki",
+  "kategoria": "torty",
+  "nazwa": "Tort z misiem i gwiazdkami",
+  "opis": "Miś wśród chmurek i gwiazdek, z napisem Boy or Girl na podstawie.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-mis-gwiazdki.webp"
+ },
+ {
+  "id": "tort-gipsowka",
+  "kategoria": "torty",
+  "nazwa": "Tort trzypiętrowy z gipsówką",
+  "opis": "Cienka warstwa jasnego kremu, gipsówka i eukaliptus.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-gipsowka.webp"
+ },
+ {
+  "id": "tort-gerbery",
+  "kategoria": "torty",
+  "nazwa": "Tort z gerberami",
+  "opis": "Różowe gerbery, goździki i makaroniki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-gerbery.webp"
+ },
+ {
+  "id": "tort-jezyny",
+  "kategoria": "torty",
+  "nazwa": "Tort Sto lat z owocami",
+  "opis": "Kakaowy krem ze złotym brzegiem, owoce, słodycze i miniaturowa buteleczka.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-jezyny.webp"
+ },
+ {
+  "id": "tort-owoce",
+  "kategoria": "torty",
+  "nazwa": "Tort z owocami i czekoladą",
+  "opis": "Kremowe rozety, truskawki, brzoskwinie, kiwi i kostki czekolady.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-owoce.webp"
+ },
+ {
+  "id": "tort-halloween",
+  "kategoria": "torty",
+  "nazwa": "Tort halloweenowy na 18 urodziny",
+  "opis": "Ciemny tort z nawiedzonym domem, dyniami i duszkami.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-halloween.webp"
+ },
+ {
+  "id": "tort-mis-witaj",
+  "kategoria": "torty",
+  "nazwa": "Tort z misiem Witaj w domu",
+  "opis": "Fakturowany krem ze złotem i mały miś na górze.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-mis-witaj.webp"
+ },
+ {
+  "id": "tort-rozowy-retro",
+  "kategoria": "torty",
+  "nazwa": "Tort retro z różowym kremem",
+  "opis": "Falbanki i gałązki wyciskane z kremu, napis Happy Birthday.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-rozowy-retro.webp"
+ },
+ {
+  "id": "tort-maliny",
+  "kategoria": "torty",
+  "nazwa": "Długi tort z malinami",
+  "opis": "Rząd malin na wierzchu, girlandy z kremu i bordowe kokardki.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-maliny.webp"
+ },
+ {
+  "id": "tort-czekoladki",
+  "kategoria": "torty",
+  "nazwa": "Tort z czekoladkami",
+  "opis": "Jasny krem przechodzący w kakaowy, czekoladki i zielone listki.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-czekoladki.webp"
+ },
+ {
+  "id": "tort-love",
+  "kategoria": "torty",
+  "nazwa": "Tort z sercem Love",
+  "opis": "Serce z czerwonych kwiatków i złotej posypki.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-love.webp"
+ },
+ {
+  "id": "tort-owocowy-wianek",
+  "kategoria": "torty",
+  "nazwa": "Tort z owocowym wiankiem",
+  "opis": "Czekoladowa polewa, owoce, makaroniki i lawenda.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-owocowy-wianek.webp"
+ },
+ {
+  "id": "tarta-owocowa",
+  "kategoria": "ciasta",
+  "nazwa": "Tarta z owocami",
+  "opis": "Kruchy spód, krem, maliny, jeżyny, borówki i listki mięty.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tarta-owocowa.webp"
+ },
+ {
+  "id": "ciastka-pudelko",
+  "kategoria": "ciastka",
+  "nazwa": "Pudełko ciastek",
+  "opis": "Różne ciastka w pudełku, gotowe na prezent.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/ciastka-pudelko.webp"
+ },
+ {
+  "id": "rurki",
+  "kategoria": "ciastka",
+  "nazwa": "Rurki z kremem",
+  "opis": "Chrupiące rurki z cukrem pudrem i zieloną posypką na końcach.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/rurki.webp"
+ },
+ {
+  "id": "ciastka-stol",
+  "kategoria": "ciastka",
+  "nazwa": "Ciastka na słodki stół",
+  "opis": "Rurki i kruche ciastka na przyjęcie.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/ciastka-stol.webp"
+ },
+ {
+  "id": "pierniczki",
+  "kategoria": "ciastka",
+  "nazwa": "Pierniczki świąteczne",
+  "opis": "Pierniczki dekorowane białym lukrem.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/pierniczki.webp"
+ }
+]

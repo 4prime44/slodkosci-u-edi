@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wyszukane Słodkości u Edi: torty, ciasta i ciastka</title>
+<meta name="description" content="Domowe torty, ciasta i ciastka na zamówienie. Zobacz, co piecze Edyta, i napisz na Messengerze.">
+<meta property="og:title" content="Wyszukane Słodkości u Edi">
+<meta property="og:description" content="Torty, ciasta i ciastka na zamówienie.">
+<meta name="theme-color" content="#3b2116">
+<link rel="icon" href="css/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/strona.js"></script>
+</head>
+<body>
+<a class="pomin" href="#galeria">Przejdź do wypieków</a>
+<header class="czekolada">
+  <div class="czolo">
+    <div class="czolo-tekst">
+      <h1>Wyszukane Słodkości u Edi</h1>
+      <p>Torty, ciasta i ciastka na zamówienie. Piecze i dekoruje Edyta.</p>
+      <a class="guzik" data-messenger href="https://m.me/100094192673405" target="_blank" rel="noopener">Zamów przez Messengera</a>
+    </div>
+    <img src="zdjecia/tort-figi.webp" width="1050" height="1400" alt="Tort z różową polewą, figami i owocami leśnymi" fetchpriority="high">
+  </div>
+</header>
+
+<nav class="zakladki" aria-label="Rodzaje wypieków">
+  <a href="#torty">Torty</a>
+  <a href="#ciasta">Ciasta</a>
+  <a href="#ciastka">Ciastka</a>
+</nav>
+
+<main id="galeria" tabindex="-1">
+  <h2 id="tytul" class="ukryj">Torty</h2>
+  <div id="filtry" class="filtry" role="group" aria-label="Dla kogo jest tort"></div>
+  <p id="komunikat" class="komunikat" role="status" hidden></p>
+  <div id="lista" aria-live="polite"></div>
+</main>
+
+<footer>
+  <p>Zamówienia i pytania: <a data-messenger href="https://m.me/100094192673405" target="_blank" rel="noopener">wiadomość na Messengerze</a></p>
+  <p><a href="https://www.facebook.com/profile.php?id=100094192673405" target="_blank" rel="noopener">Facebook</a> <a href="panel.html" rel="nofollow">Panel Edyty</a></p>
+</footer>
+
+<dialog id="okno" aria-labelledby="okno-nazwa">
+  <button class="zamknij" type="button" aria-label="Zamknij">✕</button>
+  <div class="okno-zdjecie"><img id="okno-img" alt=""><div id="okno-przelacz" class="przelacz" role="group" aria-label="Zdjęcia"></div></div>
+  <div class="okno-tekst">
+    <h2 id="okno-nazwa"></h2>
+    <p id="okno-opis" class="opis"></p>
+    <div id="okno-skladniki"></div>
+    <a class="guzik" data-messenger href="https://m.me/100094192673405" target="_blank" rel="noopener">Zapytaj na Messengerze</a>
+  </div>
+</dialog>
+<noscript><p class="komunikat">Włącz JavaScript, żeby zobaczyć wypieki.</p></noscript>
+</body>
+</html>
