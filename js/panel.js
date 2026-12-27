@@ -1,11 +1,11 @@
-import { KATEGORIE, DLA_KOGO, LIMITY, przefiltruj, dodajSkladniki, sprawdzWpis, el } from "./wspolne.js";
+import { KATEGORIE, LIMITY, przefiltruj, dodajSkladniki, sprawdzWpis, el } from "./wspolne.js";
 import * as baza from "./baza.js";
 import { przygotujZdjecie } from "./zdjecia.js";
 
 const $ = (id) => document.getElementById(id);
 const PODPOWIEDZI = ["mąka", "jajka", "cukier", "masło", "mleko", "śmietana", "ser", "czekolada", "kakao", "orzechy", "owoce"];
 const formularz = $("dodawanie");
-const pusty = () => ({ kategoria: "", skladniki: [], dlaKogo: [], zdjecia: {} });
+const pusty = () => ({ kategoria: "", skladniki: [], dlaKogo: [], cechy: [], zdjecia: {} });
 let stan = pusty();
 let wTrakcie = 0; // ile zdjęć się jeszcze zmniejsza
 
@@ -45,15 +45,18 @@ function rysuj() {
   if (!k) return;
   $("opis1").textContent = stan.zdjecia[1] ? "Zmień zdjęcie" : k.zdjecie1;
   $("opis2").textContent = stan.zdjecia[2] ? "Zmień zdjęcie" : `${k.zdjecie2} (można pominąć)`;
-  $("dla-kogo-pole").hidden = stan.kategoria !== "torty";
+  $("filtr-pole").hidden = !k.filtr;
   const maja = (s) => stan.skladniki.some((x) => x.toLowerCase() === s);
   $("podpowiedzi").replaceChildren(...PODPOWIEDZI.map((s) => el("button", { type: "button", "aria-pressed": String(maja(s)), onclick: () => {
     stan.skladniki = maja(s) ? stan.skladniki.filter((x) => x.toLowerCase() !== s) : dodajSkladniki(stan.skladniki, s);
     rysuj();
   } }, s)));
   $("skladniki").replaceChildren(...stan.skladniki.map((s) => el("li", {}, s, el("button", { type: "button", "aria-label": `Usuń składnik ${s}`, onclick: () => { stan.skladniki = stan.skladniki.filter((x) => x !== s); rysuj(); } }, "✕"))));
-  $("dla-kogo").replaceChildren(...Object.entries(DLA_KOGO).map(([id, n]) => el("button", { type: "button", "aria-pressed": String(stan.dlaKogo.includes(id)), onclick: () => {
-    stan.dlaKogo = stan.dlaKogo.includes(id) ? stan.dlaKogo.filter((x) => x !== id) : [...stan.dlaKogo, id];
+  if (!k.filtr) return;
+  const { pole, pytanie, opcje } = k.filtr;
+  $("filtr-pytanie").textContent = `${pytanie} (można pominąć)`;
+  $("filtr-opcje").replaceChildren(...Object.entries(opcje).map(([id, n]) => el("button", { type: "button", "aria-pressed": String(stan[pole].includes(id)), onclick: () => {
+    stan[pole] = stan[pole].includes(id) ? stan[pole].filter((x) => x !== id) : [...stan[pole], id];
     rysuj();
   } }, n)));
 }
@@ -119,6 +122,7 @@ formularz.addEventListener("submit", async (e) => {
       opis: $("opis").value.trim().slice(0, LIMITY.opis),
       skladniki: stan.skladniki,
       dlaKogo: kategoria === "torty" ? stan.dlaKogo : [],
+      cechy: kategoria === "ciasta" ? stan.cechy : [],
     }, { m: stan.zdjecia[1].male, 1: stan.zdjecia[1].duze, 2: stan.zdjecia[2]?.duze });
     wyczysc();
     $("udalo").textContent = `Dodane! „${nazwa.trim()}” jest już w zakładce ${KATEGORIE[kategoria].nazwa}.`;

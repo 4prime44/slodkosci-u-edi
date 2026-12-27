@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-import { KATEGORIE, DLA_KOGO, przefiltruj, polaczWpisy, rozbijSkladniki, dodajSkladniki, sprawdzWpis } from "../js/wspolne.js";
+import { KATEGORIE, DLA_KOGO, CECHY, przefiltruj, polaczWpisy, rozbijSkladniki, dodajSkladniki, sprawdzWpis } from "../js/wspolne.js";
 
 test("składniki wpisane z myślnikami i przecinkami", () => {
   assert.deepEqual(rozbijSkladniki("-mąka, - jajka\n• masło ,, "), ["mąka", "jajka", "masło"]);
@@ -13,6 +13,18 @@ test("filtr zakładki i dla kogo", () => {
   const w = [{ id: 1, kategoria: "torty", dlaKogo: ["niej"] }, { id: 2, kategoria: "torty" }, { id: 3, kategoria: "ciasta" }];
   assert.deepEqual(przefiltruj(w, "torty").map((x) => x.id), [1, 2]);
   assert.deepEqual(przefiltruj(w, "torty", "niej").map((x) => x.id), [1]);
+});
+test("filtr ciast", () => {
+  const w = [{ id: 1, kategoria: "ciasta", cechy: ["owoce", "galaretka"] }, { id: 2, kategoria: "ciasta" }, { id: 3, kategoria: "torty", dlaKogo: ["niej"] }];
+  assert.deepEqual(przefiltruj(w, "ciasta").map((x) => x.id), [1, 2]);
+  assert.deepEqual(przefiltruj(w, "ciasta", "galaretka").map((x) => x.id), [1]);
+  assert.deepEqual(przefiltruj(w, "ciasta", "czekolada"), []);
+});
+test("reguły bazy znają wszystkie opcje filtrów", () => {
+  const reguly = readFileSync(new URL("../firestore.rules", import.meta.url), "utf8");
+  for (const { filtr } of Object.values(KATEGORIE)) {
+    if (filtr) assert.ok(reguly.includes(`${filtr.pole}.hasOnly([${Object.keys(filtr.opcje).map((o) => `'${o}'`).join(",")}])`), filtr.pole);
+  }
 });
 test("najnowsze pierwsze, ukryte startowe znikają", () =>
   assert.deepEqual(polaczWpisy([{ id: "a", czas: 1 }, { id: "b", czas: 2 }], [{ id: "s1" }, { id: "s2" }], ["s1"]).map((x) => x.id), ["b", "a", "s2"]));
@@ -28,6 +40,8 @@ test("wpisy startowe są poprawne i mają zdjęcia", () => {
   for (const w of s) {
     assert.ok(KATEGORIE[w.kategoria]);
     assert.ok(w.dlaKogo.every((d) => DLA_KOGO[d]));
+    assert.ok((w.cechy || []).every((c) => CECHY[c]));
+    if (w.kategoria === "ciasta") assert.ok(w.cechy?.length, w.id);
     for (const p of [w.zdjecie, w.zdjecie.replace(".webp", "-m.webp")]) assert.ok(existsSync(new URL("../" + p, import.meta.url)), p);
   }
 });

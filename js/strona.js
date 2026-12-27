@@ -1,11 +1,11 @@
-import { KATEGORIE, DLA_KOGO, przefiltruj, el } from "./wspolne.js";
+import { KATEGORIE, przefiltruj, el } from "./wspolne.js";
 import { MESSENGER } from "./konfiguracja.js";
 import { wczytajWpisy, adresZdjecia } from "./baza.js";
 
 const $ = (id) => document.getElementById(id);
 const okno = $("okno");
 let wpisy = null;
-let dlaKogo = "";
+let opcja = "";
 
 document.querySelectorAll("[data-messenger]").forEach((a) => (a.href = MESSENGER));
 
@@ -41,12 +41,14 @@ function pokaz() {
     if (a.hash === "#" + k) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
   $("tytul").textContent = KATEGORIE[k].nazwa;
-  $("filtry").hidden = k !== "torty";
-  $("filtry").replaceChildren(...Object.entries({ "": "Wszystkie", ...DLA_KOGO }).map(([id, n]) =>
-    el("button", { type: "button", "aria-pressed": String(id === dlaKogo), onclick: () => { dlaKogo = id; pokaz(); $("filtry").querySelector('[aria-pressed="true"]').focus(); } }, n)));
+  const { filtr } = KATEGORIE[k];
+  $("filtry").hidden = !filtr;
+  $("filtry").setAttribute("aria-label", filtr?.pytanie ?? "");
+  $("filtry").replaceChildren(...Object.entries({ "": "Wszystkie", ...filtr?.opcje }).map(([id, n]) =>
+    el("button", { type: "button", "aria-pressed": String(id === opcja), onclick: () => { opcja = id; pokaz(); $("filtry").querySelector('[aria-pressed="true"]').focus(); } }, n)));
   if (!wpisy) return;
   obserwator.disconnect();
-  const wybrane = przefiltruj(wpisy, k, k === "torty" ? dlaKogo : "");
+  const wybrane = przefiltruj(wpisy, k, opcja);
   $("lista").replaceChildren(wybrane.length
     ? el("ul", { class: k === "torty" ? "torty" : "ciasta" }, ...wybrane.map(k === "torty" ? kartaTortu : kartaCiasta))
     : el("p", { class: "pusto" }, "Tu jeszcze nic nie ma. Napisz na Messengerze, co Ci się marzy."));
@@ -77,19 +79,19 @@ function otworz(w) {
 
 okno.querySelector(".zamknij").addEventListener("click", () => okno.close());
 okno.addEventListener("click", (e) => { if (e.target === okno) okno.close(); });
-addEventListener("hashchange", () => { dlaKogo = ""; pokaz(); });
+addEventListener("hashchange", () => { opcja = ""; pokaz(); });
 
 // Zakładka przewija na początek listy zamiast skakać po stronie.
 document.querySelector(".zakladki").addEventListener("click", (e) => {
   const a = e.target.closest("a");
   if (!a) return;
   e.preventDefault();
-  if (location.hash !== a.hash) { history.pushState(null, "", a.hash); dlaKogo = ""; }
+  if (location.hash !== a.hash) { history.pushState(null, "", a.hash); opcja = ""; }
   pokaz();
   const gora = $("galeria").getBoundingClientRect().top + scrollY - document.querySelector(".zakladki").offsetHeight;
   if (scrollY > gora) scrollTo(0, gora);
 });
-addEventListener("popstate", pokaz);
+addEventListener("popstate", () => { opcja = ""; pokaz(); });
 
 pokaz();
 try {

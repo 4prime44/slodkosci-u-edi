@@ -9,7 +9,7 @@ service cloud.firestore {
       allow read: if true;
       allow delete: if edyta();
       allow create: if edyta()
-        && request.resource.data.keys().hasOnly(['kategoria','nazwa','opis','skladniki','dlaKogo','maDrugie','utworzono'])
+        && request.resource.data.keys().hasOnly(['kategoria','nazwa','opis','skladniki','dlaKogo','cechy','maDrugie','utworzono'])
         && request.resource.data.kategoria in ['torty','ciasta','ciastka']
         && request.resource.data.nazwa is string
         && request.resource.data.nazwa.size() > 0 && request.resource.data.nazwa.size() <= 80
@@ -17,6 +17,8 @@ service cloud.firestore {
         && request.resource.data.skladniki is list && request.resource.data.skladniki.size() <= 30
         && request.resource.data.dlaKogo is list
         && request.resource.data.dlaKogo.hasOnly(['dzieci','niej','niego'])
+        && request.resource.data.cechy is list
+        && request.resource.data.cechy.hasOnly(['owoce','galaretka','czekolada','bakalie'])
         && request.resource.data.maDrugie is bool
         && request.resource.data.utworzono == request.time;
     }

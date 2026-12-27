@@ -1,14 +1,20 @@
 // Czyste funkcje i nazwy wspólne dla strony i panelu.
+export const DLA_KOGO = { dzieci: "Dla dzieci", niej: "Dla niej", niego: "Dla niego" };
+export const CECHY = { owoce: "Z owocami", galaretka: "Z galaretką", czekolada: "Z czekoladą", bakalie: "Z bakaliami i orzechami" };
+
+// filtr: pole wpisu, po którym filtruje się zakładkę. Nowe opcje trzeba dopisać też w firestore.rules.
 export const KATEGORIE = {
   torty: {
     nazwa: "Torty", jeden: "Tort",
     zdjecie1: "Zdjęcie tortu", zdjecie2: "Zdjęcie środka tortu",
     podpisy: ["Z zewnątrz", "W środku"],
+    filtr: { pole: "dlaKogo", pytanie: "Dla kogo?", opcje: DLA_KOGO },
   },
   ciasta: {
     nazwa: "Ciasta", jeden: "Ciasto lub placek",
     zdjecie1: "Zdjęcie środka, żeby było widać warstwy", zdjecie2: "Zdjęcie całego ciasta",
     podpisy: ["W środku", "W całości"],
+    filtr: { pole: "cechy", pytanie: "Jakie to ciasto?", opcje: CECHY },
   },
   ciastka: {
     nazwa: "Ciastka", jeden: "Ciastka",
@@ -17,12 +23,11 @@ export const KATEGORIE = {
   },
 };
 
-export const DLA_KOGO = { dzieci: "Dla dzieci", niej: "Dla niej", niego: "Dla niego" };
-
 export const LIMITY = { nazwa: 80, opis: 1500, skladnik: 40, skladniki: 30 };
 
-export function przefiltruj(wpisy, kategoria, dlaKogo = "") {
-  return wpisy.filter((w) => w.kategoria === kategoria && (!dlaKogo || (w.dlaKogo || []).includes(dlaKogo)));
+export function przefiltruj(wpisy, kategoria, opcja = "") {
+  const pole = KATEGORIE[kategoria].filtr?.pole;
+  return wpisy.filter((w) => w.kategoria === kategoria && (!opcja || !pole || (w[pole] || []).includes(opcja)));
 }
 
 export function polaczWpisy(zBazy, startowe, ukryte) {
