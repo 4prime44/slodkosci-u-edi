@@ -57,8 +57,12 @@ function pokaz() {
 function otworz(w) {
   const podpisy = KATEGORIE[w.kategoria].podpisy;
   $("okno-nazwa").textContent = w.nazwa;
-  $("okno-nazwa").classList.toggle("ukryj", w.kategoria === "torty");
+  // Przy torcie okno pokazuje tylko duże zdjęcie i przycisk do Messengera.
+  const tort = w.kategoria === "torty";
+  okno.classList.toggle("sam-tort", tort);
+  $("okno-nazwa").classList.toggle("ukryj", tort);
   $("okno-opis").textContent = w.opis || "";
+  $("okno-opis").hidden = $("okno-skladniki").hidden = tort;
   $("okno-skladniki").replaceChildren(...[listaSkladnikow(w)].filter(Boolean));
   const img = $("okno-img");
   const ustaw = async (nr) => {
