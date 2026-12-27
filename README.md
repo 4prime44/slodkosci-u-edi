@@ -21,7 +21,7 @@ Wrzuć cały folder do repozytorium, potem Settings → Pages → Deploy from a 
 
 1. Wejdź na `…/panel.html` (link „Panel Edyty” na dole strony) i zaloguj się. Telefon zapamięta logowanie.
 2. Wybierz: Tort, Ciasto lub placek albo Ciastka.
-3. Dodaj zdjęcie i nazwę. Opis, składniki i drugie zdjęcie można pominąć. Przy torcie możesz zaznaczyć, dla kogo jest i na jaką okazję (18 urodziny, chrzciny, Pierwsza Komunia Święta), a przy cieście, czy jest z owocami, galaretką, czekoladą albo bakaliami. Po tym działają filtry na stronie.
+3. Dodaj zdjęcie i nazwę. Opis, składniki i drugie zdjęcie można pominąć. Przy torcie możesz zaznaczyć, dla kogo jest i na jaką okazję (18 urodziny, Chrzest Święty, Pierwsza Komunia Święta), a przy cieście, czy jest z owocami, galaretką, czekoladą albo bakaliami. Po tym działają filtry na stronie.
 4. Kliknij „Dodaj na stronę”. Wpis od razu jest w swojej zakładce.
 5. Usuwanie: lista na dole panelu, przycisk „Usuń”.
 
