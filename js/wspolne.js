@@ -1,5 +1,5 @@
 // Czyste funkcje i nazwy wspólne dla strony i panelu.
-export const DLA_KOGO = { dzieci: "Dla dzieci", niej: "Dla niej", niego: "Dla niego", osiemnastka: "18 urodziny", chrzest: "Chrzciny", komunia: "Komunia święta" };
+export const DLA_KOGO = { dzieci: "Dla dzieci", niej: "Dla niej", niego: "Dla niego", osiemnastka: "18 urodziny", chrzest: "Chrzciny", komunia: "Pierwsza Komunia Święta" };
 export const CECHY = { owoce: "Z owocami", galaretka: "Z galaretką", czekolada: "Z czekoladą", bakalie: "Z bakaliami i orzechami" };
 
 // filtr: pole wpisu, po którym filtruje się zakładkę. Nowe opcje trzeba dopisać też w firestore.rules.

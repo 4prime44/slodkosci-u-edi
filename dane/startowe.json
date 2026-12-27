@@ -1,154 +1,174 @@
 [
  {
-  "id": "tort-figi",
+  "id": "tort-whisky-18",
   "kategoria": "torty",
-  "nazwa": "Tort z figami",
-  "opis": "Jasny krem, malinowa polewa i wianek z fig, winogron i owoców leśnych.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-figi.webp"
- },
- {
-  "id": "tort-piwonie",
-  "kategoria": "torty",
-  "nazwa": "Tort z piwoniami",
-  "opis": "Dwa wianki z różowych kwiatów, na górze i u podstawy.",
+  "nazwa": "Tort z whisky i słodyczami na 18 urodziny",
+  "opis": "Miniaturowa buteleczka, ciastka i czekoladki.",
   "skladniki": [],
   "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-piwonie.webp"
- },
- {
-  "id": "tort-narzedzia",
-  "kategoria": "torty",
-  "nazwa": "Tort dla majsterkowicza",
-  "opis": "Czekoladowa polewa, słodycze i owoce dookoła, a na środku młotek i piła.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-narzedzia.webp"
- },
- {
-  "id": "tort-mis-gwiazdki",
-  "kategoria": "torty",
-  "nazwa": "Tort z misiem i gwiazdkami",
-  "opis": "Miś wśród chmurek i gwiazdek, z napisem Boy or Girl na podstawie.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-mis-gwiazdki.webp"
- },
- {
-  "id": "tort-gipsowka",
-  "kategoria": "torty",
-  "nazwa": "Tort trzypiętrowy z gipsówką",
-  "opis": "Cienka warstwa jasnego kremu, gipsówka i eukaliptus.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-gipsowka.webp"
- },
- {
-  "id": "tort-gerbery",
-  "kategoria": "torty",
-  "nazwa": "Tort z gerberami",
-  "opis": "Różowe gerbery, goździki i makaroniki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-gerbery.webp"
- },
- {
-  "id": "tort-jezyny",
-  "kategoria": "torty",
-  "nazwa": "Tort Sto lat z owocami",
-  "opis": "Kakaowy krem ze złotym brzegiem, owoce, słodycze i miniaturowa buteleczka.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-jezyny.webp"
- },
- {
-  "id": "tort-owoce",
-  "kategoria": "torty",
-  "nazwa": "Tort z owocami i czekoladą",
-  "opis": "Kremowe rozety, truskawki, brzoskwinie, kiwi i kostki czekolady.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-owoce.webp"
- },
- {
-  "id": "tort-halloween",
-  "kategoria": "torty",
-  "nazwa": "Tort halloweenowy na 18 urodziny",
-  "opis": "Ciemny tort z nawiedzonym domem, dyniami i duszkami.",
-  "skladniki": [],
-  "dlaKogo": [
+   "niego",
    "osiemnastka"
   ],
-  "zdjecie": "zdjecia/tort-halloween.webp"
+  "zdjecie": "zdjecia/tort-whisky-18.webp"
  },
  {
-  "id": "tort-mis-witaj",
+  "id": "tort-podroznik-18",
   "kategoria": "torty",
-  "nazwa": "Tort z misiem Witaj w domu",
-  "opis": "Fakturowany krem ze złotem i mały miś na górze.",
+  "nazwa": "Tort dla podróżnika na 18 urodziny",
+  "opis": "Samolot z chmurą dymu, walizki, aparat i mapa świata.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "niego",
+   "osiemnastka"
   ],
-  "zdjecie": "zdjecia/tort-mis-witaj.webp"
+  "zdjecie": "zdjecia/tort-podroznik-18.webp"
  },
  {
-  "id": "tort-rozowy-retro",
+  "id": "tort-borowki-czekolada",
   "kategoria": "torty",
-  "nazwa": "Tort retro z różowym kremem",
-  "opis": "Falbanki i gałązki wyciskane z kremu, napis Happy Birthday.",
+  "nazwa": "Tort z borówkami i ciemną polewą",
+  "opis": "Borówki, ciastka, pralinki i listki mięty.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-borowki-czekolada.webp"
+ },
+ {
+  "id": "tort-gerbera-80",
+  "kategoria": "torty",
+  "nazwa": "Tort z gerberą na 80 urodziny",
+  "opis": "Gerbery, różowe kwiaty i kolorowy wzór na kremie.",
   "skladniki": [],
   "dlaKogo": [
    "niej"
   ],
-  "zdjecie": "zdjecia/tort-rozowy-retro.webp"
+  "zdjecie": "zdjecia/tort-gerbera-80.webp"
  },
  {
-  "id": "tort-maliny",
+  "id": "tort-czarno-bialy",
   "kategoria": "torty",
-  "nazwa": "Długi tort z malinami",
-  "opis": "Rząd malin na wierzchu, girlandy z kremu i bordowe kokardki.",
+  "nazwa": "Czarno-biały tort z kulami",
+  "opis": "Czarny pas kremu, czarne i srebrne kule.",
   "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-maliny.webp"
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-czarno-bialy.webp"
  },
  {
-  "id": "tort-czekoladki",
+  "id": "tort-traktor-farma",
   "kategoria": "torty",
-  "nazwa": "Tort z czekoladkami",
-  "opis": "Jasny krem przechodzący w kakaowy, czekoladki i zielone listki.",
+  "nazwa": "Tort z traktorem na farmie",
+  "opis": "Zielony traktor, płotek, drzewo i chmurki.",
   "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-czekoladki.webp"
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-traktor-farma.webp"
  },
  {
-  "id": "tort-love",
+  "id": "tort-traktor-roczek",
   "kategoria": "torty",
-  "nazwa": "Tort z sercem Love",
-  "opis": "Serce z czerwonych kwiatków i złotej posypki.",
+  "nazwa": "Tort na roczek z zielonym traktorem",
+  "opis": "Traktor w polu, płotek i chmurki.",
   "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-love.webp"
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-traktor-roczek.webp"
  },
  {
-  "id": "tort-owocowy-wianek",
+  "id": "tort-rowerzystka-50",
   "kategoria": "torty",
-  "nazwa": "Tort z owocowym wiankiem",
-  "opis": "Czekoladowa polewa, owoce, makaroniki i lawenda.",
+  "nazwa": "Tort dla rowerzystki na 50 urodziny",
+  "opis": "Rower z koszykiem, jaskry i goździki.",
   "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-owocowy-wianek.webp"
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-rowerzystka-50.webp"
+ },
+ {
+  "id": "tort-kolarz",
+  "kategoria": "torty",
+  "nazwa": "Tort dla kolarza",
+  "opis": "Sylwetka rowerzysty, drogowskazy i zielona trawa.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-kolarz.webp"
+ },
+ {
+  "id": "tort-komunia-gozdziki",
+  "kategoria": "torty",
+  "nazwa": "Tort komunijny z goździkami",
+  "opis": "Białe i różowe kwiaty, złoty krzyż i ozdobny napis.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "komunia"
+  ],
+  "zdjecie": "zdjecia/tort-komunia-gozdziki.webp"
+ },
+ {
+  "id": "tort-komunia-ihs",
+  "kategoria": "torty",
+  "nazwa": "Tort komunijny z IHS",
+  "opis": "Białe kwiaty, zielone akcenty i złoty krzyż z gołąbkiem.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "komunia"
+  ],
+  "zdjecie": "zdjecia/tort-komunia-ihs.webp"
+ },
+ {
+  "id": "tort-lilo-stitch-kwiaty",
+  "kategoria": "torty",
+  "nazwa": "Tort z Lilo i Stitchem i kwiatami",
+  "opis": "Duże pastelowe kwiaty, motyle i liście monstery.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-lilo-stitch-kwiaty.webp"
+ },
+ {
+  "id": "tort-sonic",
+  "kategoria": "torty",
+  "nazwa": "Tort z Sonikiem",
+  "opis": "Sonic z przyjaciółmi i niebieskie lizaki na górze.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-sonic.webp"
+ },
+ {
+  "id": "tort-czarno-srebrny-18",
+  "kategoria": "torty",
+  "nazwa": "Czarno-srebrny tort na 18 urodziny",
+  "opis": "Czarne, białe i srebrne kule spływające po boku.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego",
+   "osiemnastka"
+  ],
+  "zdjecie": "zdjecia/tort-czarno-srebrny-18.webp"
+ },
+ {
+  "id": "tort-rozowy-listki-18",
+  "kategoria": "torty",
+  "nazwa": "Różowy tort z kwiatami na 18 urodziny",
+  "opis": "Goździki, makaroniki, pralinki i zielone listki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej",
+   "osiemnastka"
+  ],
+  "zdjecie": "zdjecia/tort-rozowy-listki-18.webp"
  },
  {
   "id": "tarta-owocowa",
@@ -199,971 +219,26 @@
   "zdjecie": "zdjecia/pierniczki.webp"
  },
  {
-  "id": "tort-stal-rzeszow",
+  "id": "tort-czekoladowy-80",
   "kategoria": "torty",
-  "nazwa": "Tort dla kibica Stali Rzeszów",
-  "opis": "Herb klubu, piłka i piłkarz na boku, a dookoła zielona trawa.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-stal-rzeszow.webp"
- },
- {
-  "id": "tort-silownia",
-  "kategoria": "torty",
-  "nazwa": "Tort dla fana siłowni",
-  "opis": "Czarne sylwetki ćwiczących, odważnik i kule.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego",
-   "osiemnastka"
-  ],
-  "zdjecie": "zdjecia/tort-silownia.webp"
- },
- {
-  "id": "tort-serce-mis",
-  "kategoria": "torty",
-  "nazwa": "Czerwone serce z misiem",
-  "opis": "Tort w kształcie serca z misiem, bezami, złotymi kulami i klockami.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-serce-mis.webp"
- },
- {
-  "id": "tort-roczek-mis-motyle",
-  "kategoria": "torty",
-  "nazwa": "Tort na roczek z misiem i motylami",
-  "opis": "Różowa jedynka, miś w sukience, kwiatki i motyle na zielonym cieniowaniu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-roczek-mis-motyle.webp"
- },
- {
-  "id": "tort-real-madryt",
-  "kategoria": "torty",
-  "nazwa": "Tort dla kibica Realu Madryt",
-  "opis": "Herb klubu na boku, piłka na górze i zielona trawa dookoła.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-real-madryt.webp"
- },
- {
-  "id": "tort-karate",
-  "kategoria": "torty",
-  "nazwa": "Tort dla karateczki",
-  "opis": "Biała kimonowa bluza z czarnym pasem i sylwetka zawodniczki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-karate.webp"
- },
- {
-  "id": "tort-mis-balony",
-  "kategoria": "torty",
-  "nazwa": "Różowy tort z misiem i kulami",
-  "opis": "Miś w różowej sukience, kolorowe kule, kwiatki i motyle.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-mis-balony.webp"
- },
- {
-  "id": "tort-pas-w-kwiaty",
-  "kategoria": "torty",
-  "nazwa": "Tort z kwiatowym pasem",
-  "opis": "Kwiatowy wzór w środkowym pasie, duży kwiat i makaroniki na górze.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-pas-w-kwiaty.webp"
- },
- {
-  "id": "tort-fitness-roze",
-  "kategoria": "torty",
-  "nazwa": "Tort dla trenującej",
-  "opis": "Sylwetka z hantlem, czerwone róże, szpilki i sportowe dodatki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-fitness-roze.webp"
- },
- {
-  "id": "tort-komputer-18",
-  "kategoria": "torty",
-  "nazwa": "Tort komputerowy na 18 urodziny",
-  "opis": "Komputer, słuchawki i klawiatura dookoła tortu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego",
-   "osiemnastka"
-  ],
-  "zdjecie": "zdjecia/tort-komputer-18.webp"
- },
- {
-  "id": "tort-stitch-rozowy",
-  "kategoria": "torty",
-  "nazwa": "Różowy tort ze Stitchem",
-  "opis": "Stitch i Angel, kwiaty, liście monstery i motyle.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-stitch-rozowy.webp"
- },
- {
-  "id": "tort-chrzest-mis-niebieski",
-  "kategoria": "torty",
-  "nazwa": "Tort na chrzest z niebieskim misiem",
-  "opis": "Miś z kokardą wśród niebieskich, białych i złotych kul.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "chrzest"
-  ],
-  "zdjecie": "zdjecia/tort-chrzest-mis-niebieski.webp"
- },
- {
-  "id": "tort-czekoladowy-porzeczki",
-  "kategoria": "torty",
-  "nazwa": "Kakaowy tort z owocami leśnymi",
-  "opis": "Prążkowany krem, porzeczki, jeżyny, borówki i zielone listki.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-czekoladowy-porzeczki.webp"
- },
- {
-  "id": "tort-czarny-whisky",
-  "kategoria": "torty",
-  "nazwa": "Czarny tort z buteleczką whisky",
-  "opis": "Złote drobinki, owoce, czekoladki i miniaturowa buteleczka.",
+  "nazwa": "Czekoladowy tort na 80 urodziny",
+  "opis": "Ciemna polewa, makaroniki, borówki i pralinki.",
   "skladniki": [],
   "dlaKogo": [
    "niego"
   ],
-  "zdjecie": "zdjecia/tort-czarny-whisky.webp"
+  "zdjecie": "zdjecia/tort-czekoladowy-80.webp"
  },
  {
-  "id": "tort-rozowa-polewa-18",
+  "id": "tort-fioletowa-polewa",
   "kategoria": "torty",
-  "nazwa": "Tort z różową polewą na 18 urodziny",
-  "opis": "Makaroniki, maliny, bezy i złote kule.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej",
-   "osiemnastka"
-  ],
-  "zdjecie": "zdjecia/tort-rozowa-polewa-18.webp"
- },
- {
-  "id": "tort-roczek-mis-kule",
-  "kategoria": "torty",
-  "nazwa": "Tort na roczek z misiem i kulami",
-  "opis": "Miś trzymający pęk kul, złote motyle i małe prezenty.",
+  "nazwa": "Tort z fioletową polewą",
+  "opis": "Winogrona, jeżyny, porzeczki, makaroniki i lawenda.",
   "skladniki": [],
   "dlaKogo": [
    "dzieci"
   ],
-  "zdjecie": "zdjecia/tort-roczek-mis-kule.webp"
- },
- {
-  "id": "tort-bialy-kwiat-18",
-  "kategoria": "torty",
-  "nazwa": "Tort z dużym białym kwiatem na 18 urodziny",
-  "opis": "Kwiat ze złotym brzegiem, wachlarz i portret dziewczyny z kakaowego kremu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej",
-   "osiemnastka"
-  ],
-  "zdjecie": "zdjecia/tort-bialy-kwiat-18.webp"
- },
- {
-  "id": "tort-podroznik-50",
-  "kategoria": "torty",
-  "nazwa": "Tort dla podróżnika na 50 urodziny",
-  "opis": "Mapa świata z kremu, walizka i drogowskazy.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-podroznik-50.webp"
- },
- {
-  "id": "tort-roczek-balon-misie",
-  "kategoria": "torty",
-  "nazwa": "Tort na roczek z misiami i balonem",
-  "opis": "Dwa misie, balon, chmurki i złote kule.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-roczek-balon-misie.webp"
- },
- {
-  "id": "tort-wianek-lawenda",
-  "kategoria": "torty",
-  "nazwa": "Biały tort z wiankiem owoców i lawendą",
-  "opis": "Truskawki, jeżyny, porzeczki, kostki czekolady i lawenda.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-wianek-lawenda.webp"
- },
- {
-  "id": "tort-kakaowy-30",
-  "kategoria": "torty",
-  "nazwa": "Kakaowy tort na 30 urodziny",
-  "opis": "Czekoladki, owoce, ciastka i miniaturowa buteleczka.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-kakaowy-30.webp"
- },
- {
-  "id": "tort-teletubisie",
-  "kategoria": "torty",
-  "nazwa": "Tort z Teletubisiami",
-  "opis": "Dwa Teletubisie, uśmiechnięte słońce i chmurki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-teletubisie.webp"
- },
- {
-  "id": "tort-bialy-kwiat-70",
-  "kategoria": "torty",
-  "nazwa": "Tort z białym kwiatem na 70 urodziny",
-  "opis": "Duży kwiat ze złotym brzegiem i fakturowany krem.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-bialy-kwiat-70.webp"
- },
- {
-  "id": "tort-roczek-kwiaty-motyle",
-  "kategoria": "torty",
-  "nazwa": "Tort na roczek z kwiatami i motylami",
-  "opis": "Pastelowe kwiaty spływające po boku, miś i różowa jedynka.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-roczek-kwiaty-motyle.webp"
- },
- {
-  "id": "tort-roze-makaroniki",
-  "kategoria": "torty",
-  "nazwa": "Tort z różami i makaronikami",
-  "opis": "Różowa polewa i wianek z róż, makaroników i pralinek.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-roze-makaroniki.webp"
- },
- {
-  "id": "tort-chrzest-niebieskie-motyle",
-  "kategoria": "torty",
-  "nazwa": "Tort na chrzest z niebieskimi motylami",
-  "opis": "Śpiący bobas na białych piórkach, eustomy i motyle.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "chrzest"
-  ],
-  "zdjecie": "zdjecia/tort-chrzest-niebieskie-motyle.webp"
- },
- {
-  "id": "tort-roczek-owoce",
-  "kategoria": "torty",
-  "nazwa": "Tort na roczek z owocami",
-  "opis": "Różowa polewa i wianek z malin, jeżyn, porzeczek i agrestu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-roczek-owoce.webp"
- },
- {
-  "id": "tort-jezyk",
-  "kategoria": "torty",
-  "nazwa": "Tort leśny z jeżykiem",
-  "opis": "Pień drzewa z kremu, jeżyk, mech i leśne owoce.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-jezyk.webp"
- },
- {
-  "id": "tort-lilo-stitch-palma",
-  "kategoria": "torty",
-  "nazwa": "Tort z Lilo i Stitchem pod palmą",
-  "opis": "Palma, hawajskie kwiaty, motyle i deska surfingowa.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-lilo-stitch-palma.webp"
- },
- {
-  "id": "tort-podziekowanie-klasa",
-  "kategoria": "torty",
-  "nazwa": "Tort z podziękowaniem od klasy",
-  "opis": "Prostokątny tort z sową, wiankiem owoców, makaroników i czekoladową polewą.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-podziekowanie-klasa.webp"
- },
- {
-  "id": "tort-rozowa-polewa-roze",
-  "kategoria": "torty",
-  "nazwa": "Tort z różową polewą i różami",
-  "opis": "Róże, gipsówka, makaroniki i pralinki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-rozowa-polewa-roze.webp"
- },
- {
-  "id": "tort-bukiet-margaretki",
-  "kategoria": "torty",
-  "nazwa": "Tort jak bukiet kwiatów",
-  "opis": "Biało-różowe kwiaty i gipsówka na wrzosowym torcie z kremowym warkoczem.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-bukiet-margaretki.webp"
- },
- {
-  "id": "tort-panienski-kwiaty",
-  "kategoria": "torty",
-  "nazwa": "Tort na wieczór panieński z kwiatami",
-  "opis": "Róże, bordowe goździki, gipsówka i postać panny młodej.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-panienski-kwiaty.webp"
- },
- {
-  "id": "tort-bokser",
-  "kategoria": "torty",
-  "nazwa": "Tort dla boksera",
-  "opis": "Czerwone rękawice i mistrzowski pas na czarnym torcie.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-bokser.webp"
- },
- {
-  "id": "tort-komunia-rozowe-kwiaty",
-  "kategoria": "torty",
-  "nazwa": "Tort komunijny z różowymi kwiatami",
-  "opis": "Sylwetka dziewczynki, gołąbek, białe i różowe kwiaty.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "komunia"
-  ],
-  "zdjecie": "zdjecia/tort-komunia-rozowe-kwiaty.webp"
- },
- {
-  "id": "tort-komunia-krzyz",
-  "kategoria": "torty",
-  "nazwa": "Tort komunijny z krzyżem",
-  "opis": "Białe kwiaty, paproć i złoty krzyż z gołąbkiem.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "komunia"
-  ],
-  "zdjecie": "zdjecia/tort-komunia-krzyz.webp"
- },
- {
-  "id": "tort-komunia-rozaniec",
-  "kategoria": "torty",
-  "nazwa": "Tort komunijny z różańcem",
-  "opis": "Różaniec z białych perełek i bukiet białych kwiatów.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "komunia"
-  ],
-  "zdjecie": "zdjecia/tort-komunia-rozaniec.webp"
- },
- {
-  "id": "tort-psi-patrol",
-  "kategoria": "torty",
-  "nazwa": "Tort z Psim Patrolem",
-  "opis": "Pieski z bajki, wieża, łapki i czerwona polewa.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-psi-patrol.webp"
- },
- {
-  "id": "tort-komunia-biale-kwiaty",
-  "kategoria": "torty",
-  "nazwa": "Tort komunijny z białymi kwiatami",
-  "opis": "Bukiet na górze, złoty krzyż i płatki złota.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "komunia"
-  ],
-  "zdjecie": "zdjecia/tort-komunia-biale-kwiaty.webp"
- },
- {
-  "id": "tort-komunia-zlota-obrecz",
-  "kategoria": "torty",
-  "nazwa": "Tort komunijny ze złotą obręczą",
-  "opis": "Białe kwiaty, paproć, sylwetka dziecka i złoty krzyż.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "komunia"
-  ],
-  "zdjecie": "zdjecia/tort-komunia-zlota-obrecz.webp"
- },
- {
-  "id": "tort-komunia-alstromerie",
-  "kategoria": "torty",
-  "nazwa": "Tort komunijny z alstromeriami",
-  "opis": "Białe kwiaty z paprocią, złoty krzyż i napis w obręczy.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "komunia"
-  ],
-  "zdjecie": "zdjecia/tort-komunia-alstromerie.webp"
- },
- {
-  "id": "tort-chrzest-boho",
-  "kategoria": "torty",
-  "nazwa": "Tort na chrzest w stylu boho",
-  "opis": "Suszone trawy, złoty liść palmy i makaroniki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "chrzest"
-  ],
-  "zdjecie": "zdjecia/tort-chrzest-boho.webp"
- },
- {
-  "id": "tort-gozdziki-40",
-  "kategoria": "torty",
-  "nazwa": "Tort z goździkami na 40 urodziny",
-  "opis": "Różowe goździki, pralinki i wzór wyciskany w kremie.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-gozdziki-40.webp"
- },
- {
-  "id": "tort-gozdziki-50",
-  "kategoria": "torty",
-  "nazwa": "Tort z wiankiem goździków na 50 urodziny",
-  "opis": "Różowa polewa, goździki, gipsówka i kokosowe pralinki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-gozdziki-50.webp"
- },
- {
-  "id": "tort-wielkanocny",
-  "kategoria": "torty",
-  "nazwa": "Tort wielkanocny z barankiem",
-  "opis": "Baranek, pisanki, bazie i kremowa falbanka.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-wielkanocny.webp"
- },
- {
-  "id": "tort-komputer-15",
-  "kategoria": "torty",
-  "nazwa": "Tort komputerowy na 15 urodziny",
-  "opis": "Monitor, słuchawki i klawiatura dookoła tortu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-komputer-15.webp"
- },
- {
-  "id": "tort-policjant",
-  "kategoria": "torty",
-  "nazwa": "Tort dla policjanta",
-  "opis": "Odznaka, postać policjanta i czarno-niebieskie kule.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-policjant.webp"
- },
- {
-  "id": "tort-chrzest-bobas",
-  "kategoria": "torty",
-  "nazwa": "Tort na chrzest ze śpiącym bobasem",
-  "opis": "Bobas na białych piórkach i wianek z zieleni i gipsówki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "chrzest"
-  ],
-  "zdjecie": "zdjecia/tort-chrzest-bobas.webp"
- },
- {
-  "id": "tort-pielegniarka",
-  "kategoria": "torty",
-  "nazwa": "Tort dla pielęgniarki",
-  "opis": "Czepek, strzykawka, tabletki i linia pulsu z sercem.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-pielegniarka.webp"
- },
- {
-  "id": "tort-roze-lawenda",
-  "kategoria": "torty",
-  "nazwa": "Tort z różami, makaronikami i lawendą",
-  "opis": "Różowa polewa, bezy, pralinki i biała czekolada.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-roze-lawenda.webp"
- },
- {
-  "id": "tort-serduszka-kokardy",
-  "kategoria": "torty",
-  "nazwa": "Różowy tort z serduszkami i kokardami",
-  "opis": "Czarne serduszka i kokardki na różowym kremie, na 18 urodziny.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej",
-   "osiemnastka"
-  ],
-  "zdjecie": "zdjecia/tort-serduszka-kokardy.webp"
- },
- {
-  "id": "tort-czekoladowy-30",
-  "kategoria": "torty",
-  "nazwa": "Czekoladowy tort na 30 urodziny",
-  "opis": "Ciemna polewa, makaroniki, jeżyny, borówki i czekoladki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-czekoladowy-30.webp"
- },
- {
-  "id": "tort-piernik",
-  "kategoria": "torty",
-  "nazwa": "Tort „Niby stary piernik”",
-  "opis": "Zabawny napis, piernikowy ludzik i góra słodyczy.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-piernik.webp"
- },
- {
-  "id": "tort-mysliwy",
-  "kategoria": "torty",
-  "nazwa": "Tort dla myśliwego",
-  "opis": "Jeleń w lesie, sylwetka myśliwego z psem, mech i jeżyny.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-mysliwy.webp"
- },
- {
-  "id": "tort-motocross",
-  "kategoria": "torty",
-  "nazwa": "Torty dla fanów motocrossu",
-  "opis": "Dwa czarno-złote torty z motocyklistami i kulami.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-motocross.webp"
- },
- {
-  "id": "tort-niebieskie-fale",
-  "kategoria": "torty",
-  "nazwa": "Tort z niebieskim pasem",
-  "opis": "Odcienie niebieskiego kremu, borówki, ciastka i pralinki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-niebieskie-fale.webp"
- },
- {
-  "id": "tort-dziadek-fotel",
-  "kategoria": "torty",
-  "nazwa": "Tort dla dziadka na 70 urodziny",
-  "opis": "Dziadek w fotelu z gazetą i wianek ze słodyczy.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-dziadek-fotel.webp"
- },
- {
-  "id": "tort-kraina-lodu",
-  "kategoria": "torty",
-  "nazwa": "Tort z Krainy Lodu",
-  "opis": "Elsa, Olaf, lodowy zamek i śnieżynki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-kraina-lodu.webp"
- },
- {
-  "id": "tort-czerwone-roze",
-  "kategoria": "torty",
-  "nazwa": "Tort z czerwonymi różami",
-  "opis": "Róże, gipsówka i suszone płatki na jasnym kremie.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-czerwone-roze.webp"
- },
- {
-  "id": "tort-kubus-puchatek",
-  "kategoria": "torty",
-  "nazwa": "Tort z Kubusiem Puchatkiem",
-  "opis": "Kubuś z miodem, pszczółki i żółta falbanka z kremu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-kubus-puchatek.webp"
- },
- {
-  "id": "tort-jednorozec",
-  "kategoria": "torty",
-  "nazwa": "Tort z jednorożcem",
-  "opis": "Jednorożec, tęcza, chmurki i motyle.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-jednorozec.webp"
- },
- {
-  "id": "tort-owoce-polewa-18",
-  "kategoria": "torty",
-  "nazwa": "Tort z owocami na 18 urodziny",
-  "opis": "Czekoladowa polewa, jeżyny, porzeczki, wiśnie i makaroniki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej",
-   "osiemnastka"
-  ],
-  "zdjecie": "zdjecia/tort-owoce-polewa-18.webp"
- },
- {
-  "id": "tort-kuromi",
-  "kategoria": "torty",
-  "nazwa": "Tort z Kuromi",
-  "opis": "Kuromi, fioletowe gwiazdki i falbanki z kremu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-kuromi.webp"
- },
- {
-  "id": "tort-falbany-25",
-  "kategoria": "torty",
-  "nazwa": "Tort z białymi falbanami na 25 urodziny",
-  "opis": "Falbany jak z materiału, róże i gipsówka.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-falbany-25.webp"
- },
- {
-  "id": "tort-ciekawski-george",
-  "kategoria": "torty",
-  "nazwa": "Tort z małpką George",
-  "opis": "Uśmiechnięta małpka, żółty kapelusz, balony i banany.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-ciekawski-george.webp"
- },
- {
-  "id": "tort-rocznica-kalendarz",
-  "kategoria": "torty",
-  "nazwa": "Tort na 30 rocznicę ślubu",
-  "opis": "Kartka z kalendarza z datą ślubu, białe kwiaty i zielone kule.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-rocznica-kalendarz.webp"
- },
- {
-  "id": "tort-czarny-figi-35",
-  "kategoria": "torty",
-  "nazwa": "Czarny tort z figami na 35 urodziny",
-  "opis": "Figi, truskawki, wiśnie i srebrny napis.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-czarny-figi-35.webp"
- },
- {
-  "id": "tort-szachy",
-  "kategoria": "torty",
-  "nazwa": "Tort z szachami",
-  "opis": "Szachownica z figurami na górze i czarno-biała kratka na boku.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-szachy.webp"
- },
- {
-  "id": "tort-i-love-you",
-  "kategoria": "torty",
-  "nazwa": "Tort I love you",
-  "opis": "Czerwone serca, wstęga z napisem i złote perełki.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-i-love-you.webp"
- },
- {
-  "id": "tort-cegly-30",
-  "kategoria": "torty",
-  "nazwa": "Tort z cegiełkami na 30 urodziny",
-  "opis": "Cegły wystające spod kremu i wianek z ciastek i czekoladek.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-cegly-30.webp"
- },
- {
-  "id": "tort-hippie-bus",
-  "kategoria": "torty",
-  "nazwa": "Dwupiętrowy tort hippie na 30 urodziny",
-  "opis": "Retro bus, stokrotki i suszone trawy.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-hippie-bus.webp"
- },
- {
-  "id": "tort-stranger-things",
-  "kategoria": "torty",
-  "nazwa": "Tort Stranger Things",
-  "opis": "Demogorgon, kolorowe lampki i czarne korzenie.",
-  "skladniki": [],
-  "dlaKogo": [],
-  "zdjecie": "zdjecia/tort-stranger-things.webp"
- },
- {
-  "id": "tort-szachy-zlote",
-  "kategoria": "torty",
-  "nazwa": "Tort z czarno-złotymi szachami",
-  "opis": "Szachowe figury na górze i na boku ciemnego tortu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-szachy-zlote.webp"
- },
- {
-  "id": "tort-swinka-peppa",
-  "kategoria": "torty",
-  "nazwa": "Tort ze świnką Peppą",
-  "opis": "Peppa w koronie, laleczka w różowej sukience, balony i goździki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-swinka-peppa.webp"
- },
- {
-  "id": "tort-roczek-traktor",
-  "kategoria": "torty",
-  "nazwa": "Tort na roczek z niebieskim traktorem",
-  "opis": "Traktor, kule, borówki i zielone listki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-roczek-traktor.webp"
- },
- {
-  "id": "tort-wspolne-urodziny",
-  "kategoria": "torty",
-  "nazwa": "Tort na wspólne urodziny",
-  "opis": "Żółta i zielona polewa, gerbera i kolorowe kwiaty.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-wspolne-urodziny.webp"
- },
- {
-  "id": "tort-kwiatowy-wianek",
-  "kategoria": "torty",
-  "nazwa": "Tort z kolorowym kwiatowym wiankiem",
-  "opis": "Różowe i żółte kwiaty, gipsówka i makaroniki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-kwiatowy-wianek.webp"
- },
- {
-  "id": "tort-chrzest-mis-kule",
-  "kategoria": "torty",
-  "nazwa": "Tort na chrzest z misiem i kulami",
-  "opis": "Miś z kokardą, brązowo-złote kule i chmurki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "chrzest"
-  ],
-  "zdjecie": "zdjecia/tort-chrzest-mis-kule.webp"
- },
- {
-  "id": "tort-korona",
-  "kategoria": "torty",
-  "nazwa": "Tort z koroną",
-  "opis": "Błyszcząca korona, świeczka i płatki złota.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-korona.webp"
- },
- {
-  "id": "tort-kpop-demon-hunters",
-  "kategoria": "torty",
-  "nazwa": "Tort K-Pop Demon Hunters",
-  "opis": "Bohaterki filmu, niebieski kot i nutki na różowo-fioletowym torcie.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-kpop-demon-hunters.webp"
- },
- {
-  "id": "tort-rozowy-gozdziki-18",
-  "kategoria": "torty",
-  "nazwa": "Różowy tort z goździkami na 18 urodziny",
-  "opis": "Jasna polewa, makaroniki, maliny i goździki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej",
-   "osiemnastka"
-  ],
-  "zdjecie": "zdjecia/tort-rozowy-gozdziki-18.webp"
- },
- {
-  "id": "tort-roczek-proporczyki",
-  "kategoria": "torty",
-  "nazwa": "Tort na roczek z misiem i proporczykami",
-  "opis": "Miś, girlanda z chorągiewek i kule w odcieniach brązu.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-roczek-proporczyki.webp"
- },
- {
-  "id": "tort-autka",
-  "kategoria": "torty",
-  "nazwa": "Tort z autkami",
-  "opis": "Tor wyścigowy, trzy kolorowe autka i zielona trawa.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci"
-  ],
-  "zdjecie": "zdjecia/tort-autka.webp"
- },
- {
-  "id": "tort-pilki",
-  "kategoria": "torty",
-  "nazwa": "Tort z piłkami",
-  "opis": "Piłki nożne, zielona trawa i czarno-biały wzór na boku.",
-  "skladniki": [],
-  "dlaKogo": [
-   "dzieci",
-   "niego"
-  ],
-  "zdjecie": "zdjecia/tort-pilki.webp"
- },
- {
-  "id": "tort-gozdziki-60",
-  "kategoria": "torty",
-  "nazwa": "Tort z goździkami na 60 urodziny",
-  "opis": "Geometryczny wzór w kremie, róże, goździki i suszone płatki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-gozdziki-60.webp"
- },
- {
-  "id": "tort-panienski-makaroniki",
-  "kategoria": "torty",
-  "nazwa": "Tort na wieczór panieński z makaronikami",
-  "opis": "Pastelowe kwiaty, makaroniki i postać panny młodej.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-panienski-makaroniki.webp"
- },
- {
-  "id": "tort-szpilki-50",
-  "kategoria": "torty",
-  "nazwa": "Tort z różami i szpilkami na 50 urodziny",
-  "opis": "Czerwone róże, alstromerie, czarny tiul i szpilki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-szpilki-50.webp"
+  "zdjecie": "zdjecia/tort-fioletowa-polewa.webp"
  },
  {
   "id": "tort-pilkarz",
@@ -1178,197 +253,1122 @@
   "zdjecie": "zdjecia/tort-pilkarz.webp"
  },
  {
-  "id": "tort-fioletowa-polewa",
+  "id": "tort-szpilki-50",
   "kategoria": "torty",
-  "nazwa": "Tort z fioletową polewą",
-  "opis": "Winogrona, jeżyny, porzeczki, makaroniki i lawenda.",
+  "nazwa": "Tort z różami i szpilkami na 50 urodziny",
+  "opis": "Czerwone róże, alstromerie, czarny tiul i szpilki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-szpilki-50.webp"
+ },
+ {
+  "id": "tort-panienski-makaroniki",
+  "kategoria": "torty",
+  "nazwa": "Tort na wieczór panieński z makaronikami",
+  "opis": "Pastelowe kwiaty, makaroniki i postać panny młodej.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-panienski-makaroniki.webp"
+ },
+ {
+  "id": "tort-gozdziki-60",
+  "kategoria": "torty",
+  "nazwa": "Tort z goździkami na 60 urodziny",
+  "opis": "Geometryczny wzór w kremie, róże, goździki i suszone płatki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-gozdziki-60.webp"
+ },
+ {
+  "id": "tort-pilki",
+  "kategoria": "torty",
+  "nazwa": "Tort z piłkami",
+  "opis": "Piłki nożne, zielona trawa i czarno-biały wzór na boku.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-pilki.webp"
+ },
+ {
+  "id": "tort-autka",
+  "kategoria": "torty",
+  "nazwa": "Tort z autkami",
+  "opis": "Tor wyścigowy, trzy kolorowe autka i zielona trawa.",
   "skladniki": [],
   "dlaKogo": [
    "dzieci"
   ],
-  "zdjecie": "zdjecia/tort-fioletowa-polewa.webp"
+  "zdjecie": "zdjecia/tort-autka.webp"
  },
  {
-  "id": "tort-czekoladowy-80",
+  "id": "tort-roczek-proporczyki",
   "kategoria": "torty",
-  "nazwa": "Czekoladowy tort na 80 urodziny",
-  "opis": "Ciemna polewa, makaroniki, borówki i pralinki.",
+  "nazwa": "Tort na roczek z misiem i proporczykami",
+  "opis": "Miś, girlanda z chorągiewek i kule w odcieniach brązu.",
   "skladniki": [],
   "dlaKogo": [
-   "niego"
+   "dzieci"
   ],
-  "zdjecie": "zdjecia/tort-czekoladowy-80.webp"
+  "zdjecie": "zdjecia/tort-roczek-proporczyki.webp"
  },
  {
-  "id": "tort-rozowy-listki-18",
+  "id": "tort-rozowy-gozdziki-18",
   "kategoria": "torty",
-  "nazwa": "Różowy tort z kwiatami na 18 urodziny",
-  "opis": "Goździki, makaroniki, pralinki i zielone listki.",
+  "nazwa": "Różowy tort z goździkami na 18 urodziny",
+  "opis": "Jasna polewa, makaroniki, maliny i goździki.",
   "skladniki": [],
   "dlaKogo": [
    "niej",
    "osiemnastka"
   ],
-  "zdjecie": "zdjecia/tort-rozowy-listki-18.webp"
+  "zdjecie": "zdjecia/tort-rozowy-gozdziki-18.webp"
  },
  {
-  "id": "tort-czarno-srebrny-18",
+  "id": "tort-kpop-demon-hunters",
   "kategoria": "torty",
-  "nazwa": "Czarno-srebrny tort na 18 urodziny",
-  "opis": "Czarne, białe i srebrne kule spływające po boku.",
+  "nazwa": "Tort K-Pop Demon Hunters",
+  "opis": "Bohaterki filmu, niebieski kot i nutki na różowo-fioletowym torcie.",
   "skladniki": [],
   "dlaKogo": [
-   "niego",
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-kpop-demon-hunters.webp"
+ },
+ {
+  "id": "tort-korona",
+  "kategoria": "torty",
+  "nazwa": "Tort z koroną",
+  "opis": "Błyszcząca korona, świeczka i płatki złota.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-korona.webp"
+ },
+ {
+  "id": "tort-chrzest-mis-kule",
+  "kategoria": "torty",
+  "nazwa": "Tort na chrzest z misiem i kulami",
+  "opis": "Miś z kokardą, brązowo-złote kule i chmurki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "chrzest"
+  ],
+  "zdjecie": "zdjecia/tort-chrzest-mis-kule.webp"
+ },
+ {
+  "id": "tort-kwiatowy-wianek",
+  "kategoria": "torty",
+  "nazwa": "Tort z kolorowym kwiatowym wiankiem",
+  "opis": "Różowe i żółte kwiaty, gipsówka i makaroniki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-kwiatowy-wianek.webp"
+ },
+ {
+  "id": "tort-wspolne-urodziny",
+  "kategoria": "torty",
+  "nazwa": "Tort na wspólne urodziny",
+  "opis": "Żółta i zielona polewa, gerbera i kolorowe kwiaty.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-wspolne-urodziny.webp"
+ },
+ {
+  "id": "tort-roczek-traktor",
+  "kategoria": "torty",
+  "nazwa": "Tort na roczek z niebieskim traktorem",
+  "opis": "Traktor, kule, borówki i zielone listki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-roczek-traktor.webp"
+ },
+ {
+  "id": "tort-swinka-peppa",
+  "kategoria": "torty",
+  "nazwa": "Tort ze świnką Peppą",
+  "opis": "Peppa w koronie, laleczka w różowej sukience, balony i goździki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-swinka-peppa.webp"
+ },
+ {
+  "id": "tort-szachy-zlote",
+  "kategoria": "torty",
+  "nazwa": "Tort z czarno-złotymi szachami",
+  "opis": "Szachowe figury na górze i na boku ciemnego tortu.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-szachy-zlote.webp"
+ },
+ {
+  "id": "tort-stranger-things",
+  "kategoria": "torty",
+  "nazwa": "Tort Stranger Things",
+  "opis": "Demogorgon, kolorowe lampki i czarne korzenie.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-stranger-things.webp"
+ },
+ {
+  "id": "tort-hippie-bus",
+  "kategoria": "torty",
+  "nazwa": "Dwupiętrowy tort hippie na 30 urodziny",
+  "opis": "Retro bus, stokrotki i suszone trawy.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-hippie-bus.webp"
+ },
+ {
+  "id": "tort-cegly-30",
+  "kategoria": "torty",
+  "nazwa": "Tort z cegiełkami na 30 urodziny",
+  "opis": "Cegły wystające spod kremu i wianek z ciastek i czekoladek.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-cegly-30.webp"
+ },
+ {
+  "id": "tort-i-love-you",
+  "kategoria": "torty",
+  "nazwa": "Tort I love you",
+  "opis": "Czerwone serca, wstęga z napisem i złote perełki.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-i-love-you.webp"
+ },
+ {
+  "id": "tort-szachy",
+  "kategoria": "torty",
+  "nazwa": "Tort z szachami",
+  "opis": "Szachownica z figurami na górze i czarno-biała kratka na boku.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-szachy.webp"
+ },
+ {
+  "id": "tort-czarny-figi-35",
+  "kategoria": "torty",
+  "nazwa": "Czarny tort z figami na 35 urodziny",
+  "opis": "Figi, truskawki, wiśnie i srebrny napis.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-czarny-figi-35.webp"
+ },
+ {
+  "id": "tort-rocznica-kalendarz",
+  "kategoria": "torty",
+  "nazwa": "Tort na 30 rocznicę ślubu",
+  "opis": "Kartka z kalendarza z datą ślubu, białe kwiaty i zielone kule.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-rocznica-kalendarz.webp"
+ },
+ {
+  "id": "tort-ciekawski-george",
+  "kategoria": "torty",
+  "nazwa": "Tort z małpką George",
+  "opis": "Uśmiechnięta małpka, żółty kapelusz, balony i banany.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-ciekawski-george.webp"
+ },
+ {
+  "id": "tort-falbany-25",
+  "kategoria": "torty",
+  "nazwa": "Tort z białymi falbanami na 25 urodziny",
+  "opis": "Falbany jak z materiału, róże i gipsówka.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-falbany-25.webp"
+ },
+ {
+  "id": "tort-kuromi",
+  "kategoria": "torty",
+  "nazwa": "Tort z Kuromi",
+  "opis": "Kuromi, fioletowe gwiazdki i falbanki z kremu.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-kuromi.webp"
+ },
+ {
+  "id": "tort-owoce-polewa-18",
+  "kategoria": "torty",
+  "nazwa": "Tort z owocami na 18 urodziny",
+  "opis": "Czekoladowa polewa, jeżyny, porzeczki, wiśnie i makaroniki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej",
    "osiemnastka"
   ],
-  "zdjecie": "zdjecia/tort-czarno-srebrny-18.webp"
+  "zdjecie": "zdjecia/tort-owoce-polewa-18.webp"
  },
  {
-  "id": "tort-sonic",
+  "id": "tort-jednorozec",
   "kategoria": "torty",
-  "nazwa": "Tort z Sonikiem",
-  "opis": "Sonic z przyjaciółmi i niebieskie lizaki na górze.",
+  "nazwa": "Tort z jednorożcem",
+  "opis": "Jednorożec, tęcza, chmurki i motyle.",
   "skladniki": [],
   "dlaKogo": [
    "dzieci"
   ],
-  "zdjecie": "zdjecia/tort-sonic.webp"
+  "zdjecie": "zdjecia/tort-jednorozec.webp"
  },
  {
-  "id": "tort-lilo-stitch-kwiaty",
+  "id": "tort-kubus-puchatek",
   "kategoria": "torty",
-  "nazwa": "Tort z Lilo i Stitchem i kwiatami",
-  "opis": "Duże pastelowe kwiaty, motyle i liście monstery.",
+  "nazwa": "Tort z Kubusiem Puchatkiem",
+  "opis": "Kubuś z miodem, pszczółki i żółta falbanka z kremu.",
   "skladniki": [],
   "dlaKogo": [
    "dzieci"
   ],
-  "zdjecie": "zdjecia/tort-lilo-stitch-kwiaty.webp"
+  "zdjecie": "zdjecia/tort-kubus-puchatek.webp"
  },
  {
-  "id": "tort-komunia-ihs",
+  "id": "tort-czerwone-roze",
   "kategoria": "torty",
-  "nazwa": "Tort komunijny z IHS",
-  "opis": "Białe kwiaty, zielone akcenty i złoty krzyż z gołąbkiem.",
+  "nazwa": "Tort z czerwonymi różami",
+  "opis": "Róże, gipsówka i suszone płatki na jasnym kremie.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-czerwone-roze.webp"
+ },
+ {
+  "id": "tort-kraina-lodu",
+  "kategoria": "torty",
+  "nazwa": "Tort z Krainy Lodu",
+  "opis": "Elsa, Olaf, lodowy zamek i śnieżynki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-kraina-lodu.webp"
+ },
+ {
+  "id": "tort-dziadek-fotel",
+  "kategoria": "torty",
+  "nazwa": "Tort dla dziadka na 70 urodziny",
+  "opis": "Dziadek w fotelu z gazetą i wianek ze słodyczy.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-dziadek-fotel.webp"
+ },
+ {
+  "id": "tort-niebieskie-fale",
+  "kategoria": "torty",
+  "nazwa": "Tort z niebieskim pasem",
+  "opis": "Odcienie niebieskiego kremu, borówki, ciastka i pralinki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-niebieskie-fale.webp"
+ },
+ {
+  "id": "tort-motocross",
+  "kategoria": "torty",
+  "nazwa": "Torty dla fanów motocrossu",
+  "opis": "Dwa czarno-złote torty z motocyklistami i kulami.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-motocross.webp"
+ },
+ {
+  "id": "tort-mysliwy",
+  "kategoria": "torty",
+  "nazwa": "Tort dla myśliwego",
+  "opis": "Jeleń w lesie, sylwetka myśliwego z psem, mech i jeżyny.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-mysliwy.webp"
+ },
+ {
+  "id": "tort-piernik",
+  "kategoria": "torty",
+  "nazwa": "Tort „Niby stary piernik”",
+  "opis": "Zabawny napis, piernikowy ludzik i góra słodyczy.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-piernik.webp"
+ },
+ {
+  "id": "tort-czekoladowy-30",
+  "kategoria": "torty",
+  "nazwa": "Czekoladowy tort na 30 urodziny",
+  "opis": "Ciemna polewa, makaroniki, jeżyny, borówki i czekoladki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-czekoladowy-30.webp"
+ },
+ {
+  "id": "tort-serduszka-kokardy",
+  "kategoria": "torty",
+  "nazwa": "Różowy tort z serduszkami i kokardami",
+  "opis": "Czarne serduszka i kokardki na różowym kremie, na 18 urodziny.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej",
+   "osiemnastka"
+  ],
+  "zdjecie": "zdjecia/tort-serduszka-kokardy.webp"
+ },
+ {
+  "id": "tort-roze-lawenda",
+  "kategoria": "torty",
+  "nazwa": "Tort z różami, makaronikami i lawendą",
+  "opis": "Różowa polewa, bezy, pralinki i biała czekolada.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-roze-lawenda.webp"
+ },
+ {
+  "id": "tort-pielegniarka",
+  "kategoria": "torty",
+  "nazwa": "Tort dla pielęgniarki",
+  "opis": "Czepek, strzykawka, tabletki i linia pulsu z sercem.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-pielegniarka.webp"
+ },
+ {
+  "id": "tort-chrzest-bobas",
+  "kategoria": "torty",
+  "nazwa": "Tort na chrzest ze śpiącym bobasem",
+  "opis": "Bobas na białych piórkach i wianek z zieleni i gipsówki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "chrzest"
+  ],
+  "zdjecie": "zdjecia/tort-chrzest-bobas.webp"
+ },
+ {
+  "id": "tort-policjant",
+  "kategoria": "torty",
+  "nazwa": "Tort dla policjanta",
+  "opis": "Odznaka, postać policjanta i czarno-niebieskie kule.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-policjant.webp"
+ },
+ {
+  "id": "tort-komputer-15",
+  "kategoria": "torty",
+  "nazwa": "Tort komputerowy na 15 urodziny",
+  "opis": "Monitor, słuchawki i klawiatura dookoła tortu.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-komputer-15.webp"
+ },
+ {
+  "id": "tort-wielkanocny",
+  "kategoria": "torty",
+  "nazwa": "Tort wielkanocny z barankiem",
+  "opis": "Baranek, pisanki, bazie i kremowa falbanka.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-wielkanocny.webp"
+ },
+ {
+  "id": "tort-gozdziki-50",
+  "kategoria": "torty",
+  "nazwa": "Tort z wiankiem goździków na 50 urodziny",
+  "opis": "Różowa polewa, goździki, gipsówka i kokosowe pralinki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-gozdziki-50.webp"
+ },
+ {
+  "id": "tort-gozdziki-40",
+  "kategoria": "torty",
+  "nazwa": "Tort z goździkami na 40 urodziny",
+  "opis": "Różowe goździki, pralinki i wzór wyciskany w kremie.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-gozdziki-40.webp"
+ },
+ {
+  "id": "tort-chrzest-boho",
+  "kategoria": "torty",
+  "nazwa": "Tort na chrzest w stylu boho",
+  "opis": "Suszone trawy, złoty liść palmy i makaroniki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "chrzest"
+  ],
+  "zdjecie": "zdjecia/tort-chrzest-boho.webp"
+ },
+ {
+  "id": "tort-komunia-alstromerie",
+  "kategoria": "torty",
+  "nazwa": "Tort komunijny z alstromeriami",
+  "opis": "Białe kwiaty z paprocią, złoty krzyż i napis w obręczy.",
   "skladniki": [],
   "dlaKogo": [
    "dzieci",
    "komunia"
   ],
-  "zdjecie": "zdjecia/tort-komunia-ihs.webp"
+  "zdjecie": "zdjecia/tort-komunia-alstromerie.webp"
  },
  {
-  "id": "tort-komunia-gozdziki",
+  "id": "tort-komunia-zlota-obrecz",
   "kategoria": "torty",
-  "nazwa": "Tort komunijny z goździkami",
-  "opis": "Białe i różowe kwiaty, złoty krzyż i ozdobny napis.",
+  "nazwa": "Tort komunijny ze złotą obręczą",
+  "opis": "Białe kwiaty, paproć, sylwetka dziecka i złoty krzyż.",
   "skladniki": [],
   "dlaKogo": [
    "dzieci",
    "komunia"
   ],
-  "zdjecie": "zdjecia/tort-komunia-gozdziki.webp"
+  "zdjecie": "zdjecia/tort-komunia-zlota-obrecz.webp"
  },
  {
-  "id": "tort-kolarz",
+  "id": "tort-komunia-biale-kwiaty",
   "kategoria": "torty",
-  "nazwa": "Tort dla kolarza",
-  "opis": "Sylwetka rowerzysty, drogowskazy i zielona trawa.",
+  "nazwa": "Tort komunijny z białymi kwiatami",
+  "opis": "Bukiet na górze, złoty krzyż i płatki złota.",
   "skladniki": [],
   "dlaKogo": [
-   "niego"
+   "dzieci",
+   "komunia"
   ],
-  "zdjecie": "zdjecia/tort-kolarz.webp"
+  "zdjecie": "zdjecia/tort-komunia-biale-kwiaty.webp"
  },
  {
-  "id": "tort-rowerzystka-50",
+  "id": "tort-psi-patrol",
   "kategoria": "torty",
-  "nazwa": "Tort dla rowerzystki na 50 urodziny",
-  "opis": "Rower z koszykiem, jaskry i goździki.",
-  "skladniki": [],
-  "dlaKogo": [
-   "niej"
-  ],
-  "zdjecie": "zdjecia/tort-rowerzystka-50.webp"
- },
- {
-  "id": "tort-traktor-roczek",
-  "kategoria": "torty",
-  "nazwa": "Tort na roczek z zielonym traktorem",
-  "opis": "Traktor w polu, płotek i chmurki.",
+  "nazwa": "Tort z Psim Patrolem",
+  "opis": "Pieski z bajki, wieża, łapki i czerwona polewa.",
   "skladniki": [],
   "dlaKogo": [
    "dzieci"
   ],
-  "zdjecie": "zdjecia/tort-traktor-roczek.webp"
+  "zdjecie": "zdjecia/tort-psi-patrol.webp"
  },
  {
-  "id": "tort-traktor-farma",
+  "id": "tort-komunia-rozaniec",
   "kategoria": "torty",
-  "nazwa": "Tort z traktorem na farmie",
-  "opis": "Zielony traktor, płotek, drzewo i chmurki.",
+  "nazwa": "Tort komunijny z różańcem",
+  "opis": "Różaniec z białych perełek i bukiet białych kwiatów.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
-  "zdjecie": "zdjecia/tort-traktor-farma.webp"
+  "zdjecie": "zdjecia/tort-komunia-rozaniec.webp"
  },
  {
-  "id": "tort-czarno-bialy",
+  "id": "tort-komunia-krzyz",
   "kategoria": "torty",
-  "nazwa": "Czarno-biały tort z kulami",
-  "opis": "Czarny pas kremu, czarne i srebrne kule.",
+  "nazwa": "Tort komunijny z krzyżem",
+  "opis": "Białe kwiaty, paproć i złoty krzyż z gołąbkiem.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "komunia"
+  ],
+  "zdjecie": "zdjecia/tort-komunia-krzyz.webp"
+ },
+ {
+  "id": "tort-komunia-rozowe-kwiaty",
+  "kategoria": "torty",
+  "nazwa": "Tort komunijny z różowymi kwiatami",
+  "opis": "Sylwetka dziewczynki, gołąbek, białe i różowe kwiaty.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "komunia"
+  ],
+  "zdjecie": "zdjecia/tort-komunia-rozowe-kwiaty.webp"
+ },
+ {
+  "id": "tort-bokser",
+  "kategoria": "torty",
+  "nazwa": "Tort dla boksera",
+  "opis": "Czerwone rękawice i mistrzowski pas na czarnym torcie.",
   "skladniki": [],
   "dlaKogo": [
    "niego"
   ],
-  "zdjecie": "zdjecia/tort-czarno-bialy.webp"
+  "zdjecie": "zdjecia/tort-bokser.webp"
  },
  {
-  "id": "tort-gerbera-80",
+  "id": "tort-panienski-kwiaty",
   "kategoria": "torty",
-  "nazwa": "Tort z gerberą na 80 urodziny",
-  "opis": "Gerbery, różowe kwiaty i kolorowy wzór na kremie.",
+  "nazwa": "Tort na wieczór panieński z kwiatami",
+  "opis": "Róże, bordowe goździki, gipsówka i postać panny młodej.",
   "skladniki": [],
   "dlaKogo": [
    "niej"
   ],
-  "zdjecie": "zdjecia/tort-gerbera-80.webp"
+  "zdjecie": "zdjecia/tort-panienski-kwiaty.webp"
  },
  {
-  "id": "tort-borowki-czekolada",
+  "id": "tort-bukiet-margaretki",
   "kategoria": "torty",
-  "nazwa": "Tort z borówkami i ciemną polewą",
-  "opis": "Borówki, ciastka, pralinki i listki mięty.",
+  "nazwa": "Tort jak bukiet kwiatów",
+  "opis": "Biało-różowe kwiaty i gipsówka na wrzosowym torcie z kremowym warkoczem.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-bukiet-margaretki.webp"
+ },
+ {
+  "id": "tort-rozowa-polewa-roze",
+  "kategoria": "torty",
+  "nazwa": "Tort z różową polewą i różami",
+  "opis": "Róże, gipsówka, makaroniki i pralinki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-rozowa-polewa-roze.webp"
+ },
+ {
+  "id": "tort-podziekowanie-klasa",
+  "kategoria": "torty",
+  "nazwa": "Tort z podziękowaniem od klasy",
+  "opis": "Prostokątny tort z sową, wiankiem owoców, makaroników i czekoladową polewą.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-podziekowanie-klasa.webp"
+ },
+ {
+  "id": "tort-lilo-stitch-palma",
+  "kategoria": "torty",
+  "nazwa": "Tort z Lilo i Stitchem pod palmą",
+  "opis": "Palma, hawajskie kwiaty, motyle i deska surfingowa.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-lilo-stitch-palma.webp"
+ },
+ {
+  "id": "tort-jezyk",
+  "kategoria": "torty",
+  "nazwa": "Tort leśny z jeżykiem",
+  "opis": "Pień drzewa z kremu, jeżyk, mech i leśne owoce.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-jezyk.webp"
+ },
+ {
+  "id": "tort-roczek-owoce",
+  "kategoria": "torty",
+  "nazwa": "Tort na roczek z owocami",
+  "opis": "Różowa polewa i wianek z malin, jeżyn, porzeczek i agrestu.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-roczek-owoce.webp"
+ },
+ {
+  "id": "tort-chrzest-niebieskie-motyle",
+  "kategoria": "torty",
+  "nazwa": "Tort na chrzest z niebieskimi motylami",
+  "opis": "Śpiący bobas na białych piórkach, eustomy i motyle.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "chrzest"
+  ],
+  "zdjecie": "zdjecia/tort-chrzest-niebieskie-motyle.webp"
+ },
+ {
+  "id": "tort-roze-makaroniki",
+  "kategoria": "torty",
+  "nazwa": "Tort z różami i makaronikami",
+  "opis": "Różowa polewa i wianek z róż, makaroników i pralinek.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-roze-makaroniki.webp"
+ },
+ {
+  "id": "tort-roczek-kwiaty-motyle",
+  "kategoria": "torty",
+  "nazwa": "Tort na roczek z kwiatami i motylami",
+  "opis": "Pastelowe kwiaty spływające po boku, miś i różowa jedynka.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-roczek-kwiaty-motyle.webp"
+ },
+ {
+  "id": "tort-bialy-kwiat-70",
+  "kategoria": "torty",
+  "nazwa": "Tort z białym kwiatem na 70 urodziny",
+  "opis": "Duży kwiat ze złotym brzegiem i fakturowany krem.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-bialy-kwiat-70.webp"
+ },
+ {
+  "id": "tort-teletubisie",
+  "kategoria": "torty",
+  "nazwa": "Tort z Teletubisiami",
+  "opis": "Dwa Teletubisie, uśmiechnięte słońce i chmurki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-teletubisie.webp"
+ },
+ {
+  "id": "tort-kakaowy-30",
+  "kategoria": "torty",
+  "nazwa": "Kakaowy tort na 30 urodziny",
+  "opis": "Czekoladki, owoce, ciastka i miniaturowa buteleczka.",
   "skladniki": [],
   "dlaKogo": [
    "niego"
   ],
-  "zdjecie": "zdjecia/tort-borowki-czekolada.webp"
+  "zdjecie": "zdjecia/tort-kakaowy-30.webp"
  },
  {
-  "id": "tort-podroznik-18",
+  "id": "tort-wianek-lawenda",
   "kategoria": "torty",
-  "nazwa": "Tort dla podróżnika na 18 urodziny",
-  "opis": "Samolot z chmurą dymu, walizki, aparat i mapa świata.",
+  "nazwa": "Biały tort z wiankiem owoców i lawendą",
+  "opis": "Truskawki, jeżyny, porzeczki, kostki czekolady i lawenda.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-wianek-lawenda.webp"
+ },
+ {
+  "id": "tort-roczek-balon-misie",
+  "kategoria": "torty",
+  "nazwa": "Tort na roczek z misiami i balonem",
+  "opis": "Dwa misie, balon, chmurki i złote kule.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-roczek-balon-misie.webp"
+ },
+ {
+  "id": "tort-podroznik-50",
+  "kategoria": "torty",
+  "nazwa": "Tort dla podróżnika na 50 urodziny",
+  "opis": "Mapa świata z kremu, walizka i drogowskazy.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-podroznik-50.webp"
+ },
+ {
+  "id": "tort-bialy-kwiat-18",
+  "kategoria": "torty",
+  "nazwa": "Tort z dużym białym kwiatem na 18 urodziny",
+  "opis": "Kwiat ze złotym brzegiem, wachlarz i portret dziewczyny z kakaowego kremu.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej",
+   "osiemnastka"
+  ],
+  "zdjecie": "zdjecia/tort-bialy-kwiat-18.webp"
+ },
+ {
+  "id": "tort-roczek-mis-kule",
+  "kategoria": "torty",
+  "nazwa": "Tort na roczek z misiem i kulami",
+  "opis": "Miś trzymający pęk kul, złote motyle i małe prezenty.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-roczek-mis-kule.webp"
+ },
+ {
+  "id": "tort-rozowa-polewa-18",
+  "kategoria": "torty",
+  "nazwa": "Tort z różową polewą na 18 urodziny",
+  "opis": "Makaroniki, maliny, bezy i złote kule.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej",
+   "osiemnastka"
+  ],
+  "zdjecie": "zdjecia/tort-rozowa-polewa-18.webp"
+ },
+ {
+  "id": "tort-czarny-whisky",
+  "kategoria": "torty",
+  "nazwa": "Czarny tort z buteleczką whisky",
+  "opis": "Złote drobinki, owoce, czekoladki i miniaturowa buteleczka.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-czarny-whisky.webp"
+ },
+ {
+  "id": "tort-czekoladowy-porzeczki",
+  "kategoria": "torty",
+  "nazwa": "Kakaowy tort z owocami leśnymi",
+  "opis": "Prążkowany krem, porzeczki, jeżyny, borówki i zielone listki.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-czekoladowy-porzeczki.webp"
+ },
+ {
+  "id": "tort-chrzest-mis-niebieski",
+  "kategoria": "torty",
+  "nazwa": "Tort na chrzest z niebieskim misiem",
+  "opis": "Miś z kokardą wśród niebieskich, białych i złotych kul.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "chrzest"
+  ],
+  "zdjecie": "zdjecia/tort-chrzest-mis-niebieski.webp"
+ },
+ {
+  "id": "tort-stitch-rozowy",
+  "kategoria": "torty",
+  "nazwa": "Różowy tort ze Stitchem",
+  "opis": "Stitch i Angel, kwiaty, liście monstery i motyle.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-stitch-rozowy.webp"
+ },
+ {
+  "id": "tort-komputer-18",
+  "kategoria": "torty",
+  "nazwa": "Tort komputerowy na 18 urodziny",
+  "opis": "Komputer, słuchawki i klawiatura dookoła tortu.",
   "skladniki": [],
   "dlaKogo": [
    "niego",
    "osiemnastka"
   ],
-  "zdjecie": "zdjecia/tort-podroznik-18.webp"
+  "zdjecie": "zdjecia/tort-komputer-18.webp"
  },
  {
-  "id": "tort-whisky-18",
+  "id": "tort-fitness-roze",
   "kategoria": "torty",
-  "nazwa": "Tort z whisky i słodyczami na 18 urodziny",
-  "opis": "Miniaturowa buteleczka, ciastka i czekoladki.",
+  "nazwa": "Tort dla trenującej",
+  "opis": "Sylwetka z hantlem, czerwone róże, szpilki i sportowe dodatki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-fitness-roze.webp"
+ },
+ {
+  "id": "tort-pas-w-kwiaty",
+  "kategoria": "torty",
+  "nazwa": "Tort z kwiatowym pasem",
+  "opis": "Kwiatowy wzór w środkowym pasie, duży kwiat i makaroniki na górze.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-pas-w-kwiaty.webp"
+ },
+ {
+  "id": "tort-mis-balony",
+  "kategoria": "torty",
+  "nazwa": "Różowy tort z misiem i kulami",
+  "opis": "Miś w różowej sukience, kolorowe kule, kwiatki i motyle.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-mis-balony.webp"
+ },
+ {
+  "id": "tort-karate",
+  "kategoria": "torty",
+  "nazwa": "Tort dla karateczki",
+  "opis": "Biała kimonowa bluza z czarnym pasem i sylwetka zawodniczki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-karate.webp"
+ },
+ {
+  "id": "tort-real-madryt",
+  "kategoria": "torty",
+  "nazwa": "Tort dla kibica Realu Madryt",
+  "opis": "Herb klubu na boku, piłka na górze i zielona trawa dookoła.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-real-madryt.webp"
+ },
+ {
+  "id": "tort-roczek-mis-motyle",
+  "kategoria": "torty",
+  "nazwa": "Tort na roczek z misiem i motylami",
+  "opis": "Różowa jedynka, miś w sukience, kwiatki i motyle na zielonym cieniowaniu.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-roczek-mis-motyle.webp"
+ },
+ {
+  "id": "tort-serce-mis",
+  "kategoria": "torty",
+  "nazwa": "Czerwone serce z misiem",
+  "opis": "Tort w kształcie serca z misiem, bezami, złotymi kulami i klockami.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-serce-mis.webp"
+ },
+ {
+  "id": "tort-silownia",
+  "kategoria": "torty",
+  "nazwa": "Tort dla fana siłowni",
+  "opis": "Czarne sylwetki ćwiczących, odważnik i kule.",
   "skladniki": [],
   "dlaKogo": [
    "niego",
    "osiemnastka"
   ],
-  "zdjecie": "zdjecia/tort-whisky-18.webp"
+  "zdjecie": "zdjecia/tort-silownia.webp"
+ },
+ {
+  "id": "tort-stal-rzeszow",
+  "kategoria": "torty",
+  "nazwa": "Tort dla kibica Stali Rzeszów",
+  "opis": "Herb klubu, piłka i piłkarz na boku, a dookoła zielona trawa.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci",
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-stal-rzeszow.webp"
+ },
+ {
+  "id": "tort-owocowy-wianek",
+  "kategoria": "torty",
+  "nazwa": "Tort z owocowym wiankiem",
+  "opis": "Czekoladowa polewa, owoce, makaroniki i lawenda.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-owocowy-wianek.webp"
+ },
+ {
+  "id": "tort-love",
+  "kategoria": "torty",
+  "nazwa": "Tort z sercem Love",
+  "opis": "Serce z czerwonych kwiatków i złotej posypki.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-love.webp"
+ },
+ {
+  "id": "tort-czekoladki",
+  "kategoria": "torty",
+  "nazwa": "Tort z czekoladkami",
+  "opis": "Jasny krem przechodzący w kakaowy, czekoladki i zielone listki.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-czekoladki.webp"
+ },
+ {
+  "id": "tort-maliny",
+  "kategoria": "torty",
+  "nazwa": "Długi tort z malinami",
+  "opis": "Rząd malin na wierzchu, girlandy z kremu i bordowe kokardki.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-maliny.webp"
+ },
+ {
+  "id": "tort-rozowy-retro",
+  "kategoria": "torty",
+  "nazwa": "Tort retro z różowym kremem",
+  "opis": "Falbanki i gałązki wyciskane z kremu, napis Happy Birthday.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-rozowy-retro.webp"
+ },
+ {
+  "id": "tort-mis-witaj",
+  "kategoria": "torty",
+  "nazwa": "Tort z misiem Witaj w domu",
+  "opis": "Fakturowany krem ze złotem i mały miś na górze.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-mis-witaj.webp"
+ },
+ {
+  "id": "tort-halloween",
+  "kategoria": "torty",
+  "nazwa": "Tort halloweenowy na 18 urodziny",
+  "opis": "Ciemny tort z nawiedzonym domem, dyniami i duszkami.",
+  "skladniki": [],
+  "dlaKogo": [
+   "osiemnastka"
+  ],
+  "zdjecie": "zdjecia/tort-halloween.webp"
+ },
+ {
+  "id": "tort-owoce",
+  "kategoria": "torty",
+  "nazwa": "Tort z owocami i czekoladą",
+  "opis": "Kremowe rozety, truskawki, brzoskwinie, kiwi i kostki czekolady.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-owoce.webp"
+ },
+ {
+  "id": "tort-jezyny",
+  "kategoria": "torty",
+  "nazwa": "Tort Sto lat z owocami",
+  "opis": "Kakaowy krem ze złotym brzegiem, owoce, słodycze i miniaturowa buteleczka.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-jezyny.webp"
+ },
+ {
+  "id": "tort-gerbery",
+  "kategoria": "torty",
+  "nazwa": "Tort z gerberami",
+  "opis": "Różowe gerbery, goździki i makaroniki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-gerbery.webp"
+ },
+ {
+  "id": "tort-gipsowka",
+  "kategoria": "torty",
+  "nazwa": "Tort trzypiętrowy z gipsówką",
+  "opis": "Cienka warstwa jasnego kremu, gipsówka i eukaliptus.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-gipsowka.webp"
+ },
+ {
+  "id": "tort-mis-gwiazdki",
+  "kategoria": "torty",
+  "nazwa": "Tort z misiem i gwiazdkami",
+  "opis": "Miś wśród chmurek i gwiazdek, z napisem Boy or Girl na podstawie.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-mis-gwiazdki.webp"
+ },
+ {
+  "id": "tort-narzedzia",
+  "kategoria": "torty",
+  "nazwa": "Tort dla majsterkowicza",
+  "opis": "Czekoladowa polewa, słodycze i owoce dookoła, a na środku młotek i piła.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-narzedzia.webp"
+ },
+ {
+  "id": "tort-piwonie",
+  "kategoria": "torty",
+  "nazwa": "Tort z piwoniami",
+  "opis": "Dwa wianki z różowych kwiatów, na górze i u podstawy.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-piwonie.webp"
+ },
+ {
+  "id": "tort-figi",
+  "kategoria": "torty",
+  "nazwa": "Tort z figami",
+  "opis": "Jasny krem, malinowa polewa i wianek z fig, winogron i owoców leśnych.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-figi.webp"
  },
  {
   "id": "placek-sliwkowo-czekoladowy",
