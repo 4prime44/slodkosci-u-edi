@@ -87,7 +87,9 @@
   "nazwa": "Tort halloweenowy na 18 urodziny",
   "opis": "Ciemny tort z nawiedzonym domem, dyniami i duszkami.",
   "skladniki": [],
-  "dlaKogo": [],
+  "dlaKogo": [
+   "osiemnastka"
+  ],
   "zdjecie": "zdjecia/tort-halloween.webp"
  },
  {
@@ -215,7 +217,8 @@
   "opis": "Czarne sylwetki ćwiczących, odważnik i kule.",
   "skladniki": [],
   "dlaKogo": [
-   "niego"
+   "niego",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-silownia.webp"
  },
@@ -304,7 +307,8 @@
   "opis": "Komputer, słuchawki i klawiatura dookoła tortu.",
   "skladniki": [],
   "dlaKogo": [
-   "niego"
+   "niego",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-komputer-18.webp"
  },
@@ -326,7 +330,8 @@
   "opis": "Miś z kokardą wśród niebieskich, białych i złotych kul.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "chrzest"
   ],
   "zdjecie": "zdjecia/tort-chrzest-mis-niebieski.webp"
  },
@@ -357,7 +362,8 @@
   "opis": "Makaroniki, maliny, bezy i złote kule.",
   "skladniki": [],
   "dlaKogo": [
-   "niej"
+   "niej",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-rozowa-polewa-18.webp"
  },
@@ -379,7 +385,8 @@
   "opis": "Kwiat ze złotym brzegiem, wachlarz i portret dziewczyny z kakaowego kremu.",
   "skladniki": [],
   "dlaKogo": [
-   "niej"
+   "niej",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-bialy-kwiat-18.webp"
  },
@@ -476,7 +483,8 @@
   "opis": "Śpiący bobas na białych piórkach, eustomy i motyle.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "chrzest"
   ],
   "zdjecie": "zdjecia/tort-chrzest-niebieskie-motyle.webp"
  },
@@ -573,7 +581,8 @@
   "opis": "Sylwetka dziewczynki, gołąbek, białe i różowe kwiaty.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
   "zdjecie": "zdjecia/tort-komunia-rozowe-kwiaty.webp"
  },
@@ -584,7 +593,8 @@
   "opis": "Białe kwiaty, paproć i złoty krzyż z gołąbkiem.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
   "zdjecie": "zdjecia/tort-komunia-krzyz.webp"
  },
@@ -595,7 +605,8 @@
   "opis": "Różaniec z białych perełek i bukiet białych kwiatów.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
   "zdjecie": "zdjecia/tort-komunia-rozaniec.webp"
  },
@@ -617,7 +628,8 @@
   "opis": "Bukiet na górze, złoty krzyż i płatki złota.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
   "zdjecie": "zdjecia/tort-komunia-biale-kwiaty.webp"
  },
@@ -628,7 +640,8 @@
   "opis": "Białe kwiaty, paproć, sylwetka dziecka i złoty krzyż.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
   "zdjecie": "zdjecia/tort-komunia-zlota-obrecz.webp"
  },
@@ -639,7 +652,8 @@
   "opis": "Białe kwiaty z paprocią, złoty krzyż i napis w obręczy.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
   "zdjecie": "zdjecia/tort-komunia-alstromerie.webp"
  },
@@ -650,7 +664,8 @@
   "opis": "Suszone trawy, złoty liść palmy i makaroniki.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "chrzest"
   ],
   "zdjecie": "zdjecia/tort-chrzest-boho.webp"
  },
@@ -715,7 +730,8 @@
   "opis": "Bobas na białych piórkach i wianek z zieleni i gipsówki.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "chrzest"
   ],
   "zdjecie": "zdjecia/tort-chrzest-bobas.webp"
  },
@@ -748,7 +764,8 @@
   "opis": "Czarne serduszka i kokardki na różowym kremie, na 18 urodziny.",
   "skladniki": [],
   "dlaKogo": [
-   "niej"
+   "niej",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-serduszka-kokardy.webp"
  },
@@ -869,7 +886,8 @@
   "opis": "Czekoladowa polewa, jeżyny, porzeczki, wiśnie i makaroniki.",
   "skladniki": [],
   "dlaKogo": [
-   "niej"
+   "niej",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-owoce-polewa-18.webp"
  },
@@ -1041,7 +1059,8 @@
   "opis": "Miś z kokardą, brązowo-złote kule i chmurki.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "chrzest"
   ],
   "zdjecie": "zdjecia/tort-chrzest-mis-kule.webp"
  },
@@ -1074,7 +1093,8 @@
   "opis": "Jasna polewa, makaroniki, maliny i goździki.",
   "skladniki": [],
   "dlaKogo": [
-   "niej"
+   "niej",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-rozowy-gozdziki-18.webp"
  },
@@ -1186,7 +1206,8 @@
   "opis": "Goździki, makaroniki, pralinki i zielone listki.",
   "skladniki": [],
   "dlaKogo": [
-   "niej"
+   "niej",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-rozowy-listki-18.webp"
  },
@@ -1197,7 +1218,8 @@
   "opis": "Czarne, białe i srebrne kule spływające po boku.",
   "skladniki": [],
   "dlaKogo": [
-   "niego"
+   "niego",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-czarno-srebrny-18.webp"
  },
@@ -1230,7 +1252,8 @@
   "opis": "Białe kwiaty, zielone akcenty i złoty krzyż z gołąbkiem.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
   "zdjecie": "zdjecia/tort-komunia-ihs.webp"
  },
@@ -1241,7 +1264,8 @@
   "opis": "Białe i różowe kwiaty, złoty krzyż i ozdobny napis.",
   "skladniki": [],
   "dlaKogo": [
-   "dzieci"
+   "dzieci",
+   "komunia"
   ],
   "zdjecie": "zdjecia/tort-komunia-gozdziki.webp"
  },
@@ -1329,7 +1353,8 @@
   "opis": "Samolot z chmurą dymu, walizki, aparat i mapa świata.",
   "skladniki": [],
   "dlaKogo": [
-   "niego"
+   "niego",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-podroznik-18.webp"
  },
@@ -1340,7 +1365,8 @@
   "opis": "Miniaturowa buteleczka, ciastka i czekoladki.",
   "skladniki": [],
   "dlaKogo": [
-   "niego"
+   "niego",
+   "osiemnastka"
   ],
   "zdjecie": "zdjecia/tort-whisky-18.webp"
  },

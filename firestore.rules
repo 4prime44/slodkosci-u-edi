@@ -16,7 +16,7 @@ service cloud.firestore {
         && request.resource.data.opis is string && request.resource.data.opis.size() <= 1500
         && request.resource.data.skladniki is list && request.resource.data.skladniki.size() <= 30
         && request.resource.data.dlaKogo is list
-        && request.resource.data.dlaKogo.hasOnly(['dzieci','niej','niego'])
+        && request.resource.data.dlaKogo.hasOnly(['dzieci','niej','niego','osiemnastka','chrzest','komunia'])
         && request.resource.data.cechy is list
         && request.resource.data.cechy.hasOnly(['owoce','galaretka','czekolada','bakalie'])
         && request.resource.data.maDrugie is bool
