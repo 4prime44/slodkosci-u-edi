@@ -27,8 +27,8 @@ function listaSkladnikow(wpis) {
   return el("div", { class: "skladniki" }, el("h4", {}, "Składniki"), el("ul", {}, ...wpis.skladniki.map((s) => el("li", {}, s))));
 }
 
-// Tort ogląda się z zewnątrz: duże zdjęcie i nazwa.
-const kartaTortu = (w) => el("li", {}, el("button", { type: "button", class: "tort", onclick: () => otworz(w) }, zdjecie(w), el("span", {}, w.nazwa)));
+// Tort ogląda się z zewnątrz: samo duże zdjęcie. Nazwa zostaje w alt dla czytników ekranu.
+const kartaTortu = (w) => el("li", {}, el("button", { type: "button", class: "tort", onclick: () => otworz(w) }, zdjecie(w)));
 
 // Przy ciastach i ciastkach liczy się środek: opis i składniki od razu obok zdjęcia.
 const kartaCiasta = (w) => el("li", { class: "ciasto" },
@@ -57,6 +57,7 @@ function pokaz() {
 function otworz(w) {
   const podpisy = KATEGORIE[w.kategoria].podpisy;
   $("okno-nazwa").textContent = w.nazwa;
+  $("okno-nazwa").classList.toggle("ukryj", w.kategoria === "torty");
   $("okno-opis").textContent = w.opis || "";
   $("okno-skladniki").replaceChildren(...[listaSkladnikow(w)].filter(Boolean));
   const img = $("okno-img");

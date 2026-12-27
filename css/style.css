@@ -61,8 +61,6 @@ a{color:inherit;text-underline-offset:.2em}
 
 .torty{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(17rem,44%),1fr));gap:2rem clamp(.8rem,2vw,1.6rem)}
 .tort{display:block;width:100%;border:0;background:none;padding:0;text-align:left}
-.tort span{display:block;font:700 1.25rem/1.25 var(--tytul);padding-top:.7rem}
-.tort:hover span{text-decoration:underline;text-underline-offset:.2em}
 .torty img,.ciasto img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--krem);border-radius:.4rem}
 img.brak{opacity:.4}
 
@@ -143,7 +141,6 @@ legend{font-weight:700;padding:0;margin-bottom:.6rem}
   .ciasto,#okno[open]{grid-template-columns:1fr}
   .ciasto img{height:auto}
   .torty{gap:1.4rem .8rem}
-  .tort span{font-size:1.08rem}
   #okno-img{max-height:62dvh}
 }
 @media (prefers-reduced-motion:no-preference){
