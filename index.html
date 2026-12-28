@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  // 7m.pl pokazuje stronę w ramce: bez tych flag przeglądarka odrzuca ciasteczko i GA nic nie wysyła.
+  gtag('set', {cookie_flags: 'SameSite=None;Secure;Partitioned'});
   gtag('js', new Date());
   gtag('config', 'G-0RZTF0DDQ9');
 </script>
