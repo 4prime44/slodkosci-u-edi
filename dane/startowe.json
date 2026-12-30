@@ -1,5 +1,35 @@
 [
  {
+  "id": "drozdzowki",
+  "kategoria": "ciastka",
+  "nazwa": "Domowe drożdżówki",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/drozdzowki.webp"
+ },
+ {
+  "id": "jagodzianki",
+  "kategoria": "ciastka",
+  "nazwa": "Jagodzianki",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/jagodzianki.webp"
+ },
+ {
+  "id": "sernik-biala-czekolada",
+  "kategoria": "ciasta",
+  "nazwa": "Sernik na ciasteczkowym spodzie z białą czekoladą",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/sernik-biala-czekolada.webp",
+  "cechy": [
+   "czekolada"
+  ]
+ },
+ {
   "id": "tort-minionki",
   "kategoria": "torty",
   "nazwa": "Tort z Minionkami na 9 urodziny",
@@ -218,7 +248,9 @@
   "dlaKogo": [],
   "zdjecie": "zdjecia/placek-kolorowa-posypka.webp",
   "cechy": [
-   "czekolada"
+   "owoce",
+   "czekolada",
+   "bakalie"
   ]
  },
  {
@@ -287,7 +319,7 @@
  {
   "id": "desery-ciasteczka",
   "kategoria": "desery",
-  "nazwa": "Mini deserki z kremem z białej czekolady, ciasteczkami i galertką",
+  "nazwa": "Mini deserki z kremem z białej czekolady, ciasteczkami i galaretką",
   "opis": "",
   "skladniki": [],
   "dlaKogo": [],
