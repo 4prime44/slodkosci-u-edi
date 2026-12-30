@@ -21,6 +21,11 @@ export const KATEGORIE = {
     zdjecie1: "Zdjęcie ciastek", zdjecie2: "Drugie zdjęcie",
     podpisy: ["Pierwsze zdjęcie", "Drugie zdjęcie"],
   },
+  desery: {
+    nazwa: "Desery", jeden: "Deser",
+    zdjecie1: "Zdjęcie deseru", zdjecie2: "Drugie zdjęcie",
+    podpisy: ["Pierwsze zdjęcie", "Drugie zdjęcie"],
+  },
 };
 
 export const LIMITY = { nazwa: 80, opis: 1500, skladnik: 40, skladniki: 30 };
@@ -30,8 +35,12 @@ export function przefiltruj(wpisy, kategoria, opcja = "") {
   return wpisy.filter((w) => w.kategoria === kategoria && (!opcja || !pole || (w[pole] || []).includes(opcja)));
 }
 
+// Te wpisy pokazują się na końcu swojej zakładki, w tej kolejności. Pierwszy to tort „Dla niego” dodany w panelu.
+export const NA_KONIEC = ["yOaW4qMDqCo4GduXlS36", "tort-minionki", "tort-komunia-storczyki", "tort-rocznica-40"];
+
 export function polaczWpisy(zBazy, startowe, ukryte) {
-  return [...zBazy].sort((a, b) => b.czas - a.czas).concat(startowe.filter((w) => !ukryte.includes(w.id)));
+  return [...zBazy].sort((a, b) => b.czas - a.czas).concat(startowe.filter((w) => !ukryte.includes(w.id)))
+    .sort((a, b) => NA_KONIEC.indexOf(a.id) - NA_KONIEC.indexOf(b.id));
 }
 
 // "- mąka, - jajka" → ["mąka", "jajka"]
@@ -49,7 +58,7 @@ export function dodajSkladniki(lista, tekst) {
 
 // Zwraca komunikat dla osoby dodającej albo "" gdy wszystko gra.
 export function sprawdzWpis({ kategoria, nazwa, zdjecie1 }) {
-  if (!KATEGORIE[kategoria]) return "Wybierz, co dodajesz: tort, ciasto czy ciastka.";
+  if (!KATEGORIE[kategoria]) return "Wybierz, co dodajesz: tort, ciasto, ciastka czy deser.";
   if (!zdjecie1) return "Dodaj zdjęcie.";
   if (!nazwa.trim()) return "Wpisz nazwę.";
   return "";

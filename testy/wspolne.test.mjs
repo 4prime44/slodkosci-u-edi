@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-import { KATEGORIE, DLA_KOGO, CECHY, przefiltruj, polaczWpisy, rozbijSkladniki, dodajSkladniki, sprawdzWpis } from "../js/wspolne.js";
+import { NA_KONIEC, KATEGORIE, DLA_KOGO, CECHY, przefiltruj, polaczWpisy, rozbijSkladniki, dodajSkladniki, sprawdzWpis } from "../js/wspolne.js";
 
 test("składniki wpisane z myślnikami i przecinkami", () => {
   assert.deepEqual(rozbijSkladniki("-mąka, - jajka\n• masło ,, "), ["mąka", "jajka", "masło"]);
@@ -26,8 +26,18 @@ test("reguły bazy znają wszystkie opcje filtrów", () => {
     if (filtr) assert.ok(reguly.includes(`${filtr.pole}.hasOnly([${Object.keys(filtr.opcje).map((o) => `'${o}'`).join(",")}])`), filtr.pole);
   }
 });
+test("reguły bazy, strona i panel znają wszystkie kategorie", () => {
+  const plik = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
+  assert.ok(KATEGORIE.desery);
+  assert.ok(plik("firestore.rules").includes(`kategoria in [${Object.keys(KATEGORIE).map((k) => `'${k}'`).join(",")}]`));
+  for (const [id, k] of Object.entries(KATEGORIE)) assert.ok(plik("index.html").includes(`<a href="#${id}">${k.nazwa}</a>`), id);
+});
 test("najnowsze pierwsze, ukryte startowe znikają", () =>
   assert.deepEqual(polaczWpisy([{ id: "a", czas: 1 }, { id: "b", czas: 2 }], [{ id: "s1" }, { id: "s2" }], ["s1"]).map((x) => x.id), ["b", "a", "s2"]));
+test("wpisy z listy NA_KONIEC są ostatnie, w kolejności z listy", () => {
+  const [a, b] = NA_KONIEC;
+  assert.deepEqual(polaczWpisy([{ id: a, czas: 9 }, { id: "x", czas: 1 }], [{ id: b }, { id: "s" }], []).map((w) => w.id), ["x", "s", a, b]);
+});
 test("sprawdzanie wpisu", () => {
   assert.match(sprawdzWpis({ kategoria: "", nazwa: "x", zdjecie1: {} }), /Wybierz/);
   assert.match(sprawdzWpis({ kategoria: "torty", nazwa: "x" }), /zdjęcie/);

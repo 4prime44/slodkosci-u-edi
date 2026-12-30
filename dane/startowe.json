@@ -1,5 +1,308 @@
 [
  {
+  "id": "tort-minionki",
+  "kategoria": "torty",
+  "nazwa": "Tort z Minionkami na 9 urodziny",
+  "opis": "Dwa Minionki, banany, bezy i żółte balony.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-minionki.webp"
+ },
+ {
+  "id": "tort-komunia-storczyki",
+  "kategoria": "torty",
+  "nazwa": "Tort komunijny ze storczykami",
+  "opis": "Białe róże, storczyki i paproć na gładkim kremie.",
+  "skladniki": [],
+  "dlaKogo": [
+   "komunia"
+  ],
+  "zdjecie": "zdjecia/tort-komunia-storczyki.webp"
+ },
+ {
+  "id": "tort-rocznica-40",
+  "kategoria": "torty",
+  "nazwa": "Tort na 40 rocznicę ślubu",
+  "opis": "Owoce, makaroniki, lawenda i czekoladowa polewa.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-rocznica-40.webp"
+ },
+ {
+  "id": "tort-czekolada-figi",
+  "kategoria": "torty",
+  "nazwa": "Tort z czekoladową polewą i figami",
+  "opis": "Figi, maliny, winogrona, jeżyny i listki mięty.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-czekolada-figi.webp"
+ },
+ {
+  "id": "tort-ogniste-roze",
+  "kategoria": "torty",
+  "nazwa": "Tort z czerwono-żółtymi różami",
+  "opis": "Wianek z róż, goździków i gipsówki, napis Najlepsze życzenia.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-ogniste-roze.webp"
+ },
+ {
+  "id": "tort-bluey",
+  "kategoria": "torty",
+  "nazwa": "Tort z Bluey",
+  "opis": "Bluey z rodziną, tęcza, chmurki i bezy.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-bluey.webp"
+ },
+ {
+  "id": "tort-czarne-kokardy-18",
+  "kategoria": "torty",
+  "nazwa": "Tort z czarnymi kokardami na 18 urodziny",
+  "opis": "Jasny krem, czarne serduszka i kokardy ze wstążki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej",
+   "osiemnastka"
+  ],
+  "zdjecie": "zdjecia/tort-czarne-kokardy-18.webp"
+ },
+ {
+  "id": "tort-piwonie-85",
+  "kategoria": "torty",
+  "nazwa": "Tort z bordowymi piwoniami na 85 urodziny",
+  "opis": "Prostokątny tort z różowym pasem w środku.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-piwonie-85.webp"
+ },
+ {
+  "id": "tort-kroliczek",
+  "kategoria": "torty",
+  "nazwa": "Tort z króliczkiem na 2 urodziny",
+  "opis": "Króliczek, różowe kule, motyle i kwiatki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "dzieci"
+  ],
+  "zdjecie": "zdjecia/tort-kroliczek.webp"
+ },
+ {
+  "id": "tort-rocznica-50",
+  "kategoria": "torty",
+  "nazwa": "Tort na 50 rocznicę ślubu",
+  "opis": "Gerbera, róże, gipsówka i wzór liścia na boku.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tort-rocznica-50.webp"
+ },
+ {
+  "id": "tort-malowane-kwiaty-18",
+  "kategoria": "torty",
+  "nazwa": "Tort w malowane kwiaty na 18 urodziny",
+  "opis": "Różowe i zielone kwiaty z kremu.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej",
+   "osiemnastka"
+  ],
+  "zdjecie": "zdjecia/tort-malowane-kwiaty-18.webp"
+ },
+ {
+  "id": "tort-babcia",
+  "kategoria": "torty",
+  "nazwa": "Tort dla babci",
+  "opis": "Babcia w fotelu, krzyżówka, lilie i goździki.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niej"
+  ],
+  "zdjecie": "zdjecia/tort-babcia.webp"
+ },
+ {
+  "id": "tort-informatyk-50",
+  "kategoria": "torty",
+  "nazwa": "Tort dla informatyka na 50 urodziny",
+  "opis": "Monitor, klawiatura, myszka i zielona płytka drukowana.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-informatyk-50.webp"
+ },
+ {
+  "id": "tort-owoce-90",
+  "kategoria": "torty",
+  "nazwa": "Tort z owocami na 90 urodziny",
+  "opis": "Prostokątny tort z kiwi, pomarańczą, malinami i jeżynami.",
+  "skladniki": [],
+  "dlaKogo": [
+   "niego"
+  ],
+  "zdjecie": "zdjecia/tort-owoce-90.webp"
+ },
+ {
+  "id": "tort-chrzest-biale-kwiaty",
+  "kategoria": "torty",
+  "nazwa": "Tort na chrzest z białymi kwiatami",
+  "opis": "Białe kwiaty, bezy, złoty brzeg i napis z gołąbkiem.",
+  "skladniki": [],
+  "dlaKogo": [
+   "chrzest"
+  ],
+  "zdjecie": "zdjecia/tort-chrzest-biale-kwiaty.webp"
+ },
+ {
+  "id": "sernik-mak-jablka",
+  "kategoria": "ciasta",
+  "nazwa": "Sernik z makiem i jabłkami",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/sernik-mak-jablka.webp",
+  "cechy": [
+   "owoce",
+   "czekolada"
+  ]
+ },
+ {
+  "id": "kilimandzaro",
+  "kategoria": "ciasta",
+  "nazwa": "Kilimandżaro",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/kilimandzaro.webp",
+  "cechy": [
+   "czekolada"
+  ]
+ },
+ {
+  "id": "placek-porzeczka-tiramisu",
+  "kategoria": "ciasta",
+  "nazwa": "Placek z dżemem z czarnej porzeczki i masą o smaku tiramisu",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/placek-porzeczka-tiramisu.webp",
+  "cechy": [
+   "owoce"
+  ]
+ },
+ {
+  "id": "raffaello",
+  "kategoria": "ciasta",
+  "nazwa": "Raffaello",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/raffaello.webp",
+  "cechy": [
+   "bakalie"
+  ]
+ },
+ {
+  "id": "placek-kolorowa-posypka",
+  "kategoria": "ciasta",
+  "nazwa": "Placek orzechowo-jabłkowy",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/placek-kolorowa-posypka.webp",
+  "cechy": [
+   "czekolada"
+  ]
+ },
+ {
+  "id": "ciastka-serca-imie",
+  "kategoria": "ciastka",
+  "nazwa": "Piernikowe serduszka",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/ciastka-serca-imie.webp"
+ },
+ {
+  "id": "ciastka-serca-komunia",
+  "kategoria": "ciastka",
+  "nazwa": "Piernikowe serduszka z okazji Pierwszej Komunii Świętej",
+  "opis": "Idealne na podziękowania dla gości.",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/ciastka-serca-komunia.webp"
+ },
+ {
+  "id": "ciastka-pudelka-przyjecie",
+  "kategoria": "ciastka",
+  "nazwa": "Mix różnych ciasteczek",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/ciastka-pudelka-przyjecie.webp"
+ },
+ {
+  "id": "pierniczki-pudelko",
+  "kategoria": "ciastka",
+  "nazwa": "Świąteczne pierniki",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/pierniczki-pudelko.webp"
+ },
+ {
+  "id": "desery-owocowe-kubeczki",
+  "kategoria": "desery",
+  "nazwa": "Mini deserki",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/desery-owocowe-kubeczki.webp"
+ },
+ {
+  "id": "tartaletki",
+  "kategoria": "ciastka",
+  "nazwa": "Tartaletki z owocami",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/tartaletki.webp"
+ },
+ {
+  "id": "desery-galaretka-krem",
+  "kategoria": "desery",
+  "nazwa": "Mini deserki",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/desery-galaretka-krem.webp"
+ },
+ {
+  "id": "desery-ciasteczka",
+  "kategoria": "desery",
+  "nazwa": "Mini deserki z kremem z białej czekolady, ciasteczkami i galertką",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/desery-ciasteczka.webp"
+ },
+ {
+  "id": "ciasto-na-patyku",
+  "kategoria": "desery",
+  "nazwa": "Mini serniczki",
+  "opis": "",
+  "skladniki": [],
+  "dlaKogo": [],
+  "zdjecie": "zdjecia/ciasto-na-patyku.webp"
+ },
+ {
   "id": "tort-whisky-18",
   "kategoria": "torty",
   "nazwa": "Tort z whisky i słodyczami na 18 urodziny",

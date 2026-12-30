@@ -44,8 +44,8 @@ a{color:inherit;text-underline-offset:.2em}
 .czolo p{font-size:1.3rem;max-width:26ch}
 .czolo img{position:relative;z-index:2;width:100%;height:min(66vh,35rem);object-fit:cover;object-position:50% 62%;border-radius:18rem 18rem 0 0;margin-bottom:-4.5rem}
 
-.zakladki{position:sticky;top:0;z-index:5;margin-top:9.5rem;padding:.4rem var(--bok);background:var(--biel);display:flex;justify-content:center;gap:clamp(1.2rem,6vw,4rem)}
-.zakladki a{font:700 clamp(1.5rem,4.5vw,2.3rem)/1.2 var(--tytul);text-decoration:none;padding:.5rem .2rem;border-bottom:5px solid transparent;color:var(--kakao)}
+.zakladki{position:sticky;top:0;z-index:5;margin-top:9.5rem;padding:.4rem var(--bok);background:var(--biel);display:flex;justify-content:center;gap:clamp(.7rem,4.5vw,4rem)}
+.zakladki a{font:700 clamp(1.1rem,.35rem + 4.2vw,2.3rem)/1.2 var(--tytul);text-decoration:none;padding:.5rem .2rem;border-bottom:5px solid transparent;color:var(--kakao)}
 .zakladki a:hover{border-color:var(--biszkopt)}
 .zakladki a[aria-current]{color:var(--czekolada);border-color:var(--czekolada)}
 

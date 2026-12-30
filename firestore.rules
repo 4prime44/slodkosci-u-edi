@@ -10,7 +10,7 @@ service cloud.firestore {
       allow delete: if edyta();
       allow create: if edyta()
         && request.resource.data.keys().hasOnly(['kategoria','nazwa','opis','skladniki','dlaKogo','cechy','maDrugie','utworzono'])
-        && request.resource.data.kategoria in ['torty','ciasta','ciastka']
+        && request.resource.data.kategoria in ['torty','ciasta','ciastka','desery']
         && request.resource.data.nazwa is string
         && request.resource.data.nazwa.size() > 0 && request.resource.data.nazwa.size() <= 80
         && request.resource.data.opis is string && request.resource.data.opis.size() <= 1500
